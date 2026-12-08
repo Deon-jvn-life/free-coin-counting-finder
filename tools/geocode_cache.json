@@ -1,0 +1,2789 @@
+{
+"q|1 Lethbridge Plaza, Mahwah, NJ": [],
+"q|10 Leanni Way, Palm Coast, FL": [
+{
+"cls": "highway",
+"lat": 29.5542356,
+"lon": -81.2359078,
+"osm": "Leanni Way, Palm Coast, Flagler County, Florida, 32137, United States",
+"type": "residential"
+}
+],
+"q|10 Leanni Way, Palm Coast, FL 32137": [
+{
+"cls": "highway",
+"lat": 29.5542356,
+"lon": -81.2359078,
+"osm": "Leanni Way, Palm Coast, Flagler County, Florida, 32137, United States",
+"type": "residential"
+}
+],
+"q|100 Midtown Drive, Beaufort, SC 29906": [
+{
+"cls": "place",
+"lat": 32.379578,
+"lon": -80.727114,
+"osm": "100, Midtown Drive, Battery Marina Village, Port Royal, Beaufort County, South Carolina, 29906, United States",
+"type": "house"
+}
+],
+"q|100 Pavilion Rd., Johnson City, NY": [],
+"q|100 Pavilion Road, Johnson City, NY": [],
+"q|1001 SW 2nd Ave, Boca Raton, FL 33432": [
+{
+"cls": "amenity",
+"lat": 26.3401325,
+"lon": -80.0919264,
+"osm": "Walgreens, 1001, Southwest 2nd Avenue, Royal Oak Hills, Boca Raton, Palm Beach County, Florida, 33432, United States",
+"type": "pharmacy"
+},
+{
+"cls": "amenity",
+"lat": 26.3403224,
+"lon": -80.0918382,
+"osm": "Sieng House Restaurant, 1001, Southwest 2nd Avenue, Royal Oak Hills, Boca Raton, Palm Beach County, Florida, 33432, United States",
+"type": "restaurant"
+}
+],
+"q|1015 Warner Avenue, Lewiston, ID 83501": [
+{
+"cls": "place",
+"lat": 46.3841311,
+"lon": -116.9796305,
+"osm": "1015, Warner Avenue, Lewiston, Nez Perce County, Idaho, 83501, United States",
+"type": "house"
+}
+],
+"q|10260 Pines Blvd, Pembroke Pines, FL 33026": [
+{
+"cls": "place",
+"lat": 26.0083157,
+"lon": -80.2830927,
+"osm": "10260, Pines Boulevard, Pembroke Pines, Broward County, Florida, 33026, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 26.0079074,
+"lon": -80.2831026,
+"osm": "10260, Pines Boulevard, Pembroke Pines, Broward County, Florida, 33026, United States",
+"type": "house"
+}
+],
+"q|103 E. 71st St., Loveland, CO 80538": [
+{
+"cls": "amenity",
+"lat": 40.4651914,
+"lon": -105.0769354,
+"osm": "Ent Credit Union, 103, East 71st Street, Loveland, Larimer County, Colorado, 80610, United States",
+"type": "bank"
+}
+],
+"q|10430 Chambers Rd., Commerce City, CO 80022": [
+{
+"cls": "amenity",
+"lat": 39.8858223,
+"lon": -104.8086903,
+"osm": "Wingstop, 10430, Chambers Road, Commerce City North, Commerce City, Adams County, Colorado, 80022, United States",
+"type": "fast_food"
+},
+{
+"cls": "place",
+"lat": 39.8860979,
+"lon": -104.8092172,
+"osm": "10430, Chambers Road, Commerce City North, Commerce City, Adams County, Colorado, 80022, United States",
+"type": "house"
+}
+],
+"q|10469 Southern Blvd., Royal Palm Beach, FL 33411": [
+{
+"cls": "place",
+"lat": 26.6808998,
+"lon": -80.2119203,
+"osm": "10469, Southern Boulevard, Royal Palm Beach, Palm Beach County, Florida, 33411, United States",
+"type": "house"
+}
+],
+"q|1055 State Highway 7, Broomfield, CO 80023": [
+{
+"cls": "amenity",
+"lat": 40.0008237,
+"lon": -104.999767,
+"osm": "Ent Credit Union, 1055, State Highway 7, Center Street District (Planned), Broomfield, Colorado, 80023, United States",
+"type": "bank"
+}
+],
+"q|1055 State Hwy 7, Broomfield, CO": [],
+"q|1055 State Hwy 7, Broomfield, CO 80023": [],
+"q|10570 US Hwy 1, Port St. Lucie, FL 34952": [
+{
+"cls": "place",
+"lat": 27.2715543,
+"lon": -80.2888647,
+"osm": "10570, US Highway 1, Port Saint Lucie, Saint Lucie County, Florida, 34952, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 27.269552,
+"lon": -80.287229,
+"osm": "10570, US Highway 1, Port Saint Lucie, Saint Lucie County, Florida, 34952, United States",
+"type": "house"
+}
+],
+"q|1066 E. Montague Ave, North Charleston, SC 29405": [
+{
+"cls": "building",
+"lat": 32.8817536,
+"lon": -79.9762759,
+"osm": "1066, East Montague Avenue, Park Circle, North Charleston, Charleston County, South Carolina, 29405, United States",
+"type": "yes"
+},
+{
+"cls": "amenity",
+"lat": 32.8816684,
+"lon": -79.9762099,
+"osm": "1066, East Montague Avenue, Park Circle, North Charleston, Charleston County, South Carolina, 29405, United States",
+"type": "atm"
+},
+{
+"cls": "amenity",
+"lat": 32.8818012,
+"lon": -79.9762877,
+"osm": "CPM Federal Credit Union, 1066, East Montague Avenue, Park Circle, North Charleston, Charleston County, South Carolina, 29405, United States",
+"type": "bank"
+}
+],
+"q|1069 Graves Ave, El Cajon, CA 92021": [
+{
+"cls": "place",
+"lat": 32.8100504,
+"lon": -116.9610017,
+"osm": "1069, Graves Avenue, El Cajon, San Diego County, California, 92021, United States",
+"type": "house"
+}
+],
+"q|1107 W. Drake Rd., Fort Collins, CO 80526": [
+{
+"cls": "building",
+"lat": 40.5520769,
+"lon": -105.0965209,
+"osm": "1107, West Drake Road, Fort Collins, Larimer County, Colorado, 80526, United States",
+"type": "yes"
+},
+{
+"cls": "amenity",
+"lat": 40.5521527,
+"lon": -105.096521,
+"osm": "Ent Credit Union, 1107, West Drake Road, Fort Collins, Larimer County, Colorado, 80526, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 40.5521926,
+"lon": -105.0964595,
+"osm": "1107, West Drake Road, Fort Collins, Larimer County, Colorado, 80526, United States",
+"type": "house"
+},
+{
+"cls": "shop",
+"lat": 40.5518555,
+"lon": -105.0965846,
+"osm": "Batteries Plus Bulbs, 1107, West Drake Road, Fort Collins, Larimer County, Colorado, 80526, United States",
+"type": "electronics"
+}
+],
+"q|1111 Augusta Street, Greenville, SC 29605": [
+{
+"cls": "shop",
+"lat": 34.8228998,
+"lon": -82.392865,
+"osm": "The Elephant's Trunk, 1111, Augusta Street, Knollwood, Greenville, Greenville County, South Carolina, 29605, United States",
+"type": "toys"
+},
+{
+"cls": "amenity",
+"lat": 34.8328713,
+"lon": -82.4039543,
+"osm": "CPM Federal Credit Union, 1111, Augusta Street, Downtown, Greenville, Greenville County, South Carolina, 29601, United States",
+"type": "bank"
+}
+],
+"q|1120 W 49th St, Hialeah, FL 33012": [
+{
+"cls": "place",
+"lat": 25.8658276,
+"lon": -80.3059744,
+"osm": "1120, West 49th Street, Palm Springs, Hialeah, Miami-Dade County, Florida, 33012, United States",
+"type": "house"
+}
+],
+"q|11211 E. I-25 Frontage Rd., Firestone, CO 80504": [
+{
+"cls": "amenity",
+"lat": 40.1635777,
+"lon": -104.9781068,
+"osm": "Ent Credit Union, 11211, East I-25 Frontage Road, Firestone, Weld County, Colorado, 80504, United States",
+"type": "bank"
+}
+],
+"q|11280 S. Twenty Mile Rd., Parker, CO": [
+{
+"cls": "highway",
+"lat": 39.5214508,
+"lon": -104.7759276,
+"osm": "South Twenty Mile Road, Creek Side At Parker, Parker, Douglas County, Colorado, 80134, United States",
+"type": "service"
+}
+],
+"q|11280 S. Twenty Mile Rd., Parker, CO 80134": [
+{
+"cls": "highway",
+"lat": 39.5214508,
+"lon": -104.7759276,
+"osm": "South Twenty Mile Road, Creek Side At Parker, Parker, Douglas County, Colorado, 80134, United States",
+"type": "service"
+}
+],
+"q|11280 South Twenty Mile Road, Parker, CO": [
+{
+"cls": "highway",
+"lat": 39.5214508,
+"lon": -104.7759276,
+"osm": "South Twenty Mile Road, Creek Side At Parker, Parker, Douglas County, Colorado, 80134, United States",
+"type": "service"
+}
+],
+"q|11280 South Twenty Mile Road, Parker, CO 80134": [
+{
+"cls": "highway",
+"lat": 39.5214508,
+"lon": -104.7759276,
+"osm": "South Twenty Mile Road, Creek Side At Parker, Parker, Douglas County, Colorado, 80134, United States",
+"type": "service"
+}
+],
+"q|11295 Miramar Parkway, Miramar, FL": [
+{
+"cls": "highway",
+"lat": 25.9803285,
+"lon": -80.3977826,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33029, United States",
+"type": "tertiary"
+},
+{
+"cls": "highway",
+"lat": 25.9818441,
+"lon": -80.2272059,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33025, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 25.9786608,
+"lon": -80.3778518,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33029, United States",
+"type": "secondary"
+}
+],
+"q|11295 Miramar Parkway, Miramar, FL 33025": [
+{
+"cls": "highway",
+"lat": 25.9785831,
+"lon": -80.3356197,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33025, United States",
+"type": "primary"
+}
+],
+"q|11295 Miramar Pkwy, Miramar, FL": [
+{
+"cls": "highway",
+"lat": 25.9803285,
+"lon": -80.3977826,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33029, United States",
+"type": "tertiary"
+},
+{
+"cls": "highway",
+"lat": 25.9818441,
+"lon": -80.2272059,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33025, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 25.9786608,
+"lon": -80.3778518,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33029, United States",
+"type": "secondary"
+}
+],
+"q|11295 Miramar Pkwy, Miramar, FL 33025": [
+{
+"cls": "highway",
+"lat": 25.9785831,
+"lon": -80.3356197,
+"osm": "Miramar Parkway, Miramar, Broward County, Florida, 33025, United States",
+"type": "primary"
+}
+],
+"q|11380 NW 27th Ave, Miami, FL 33167": [
+{
+"cls": "place",
+"lat": 25.8779395,
+"lon": -80.2456591,
+"osm": "11380, Northwest 27th Avenue, Westview, Miami, Miami-Dade County, Florida, 33167, United States",
+"type": "house"
+}
+],
+"q|11505 W Sample Rd, Coral Springs, FL 33065": [
+{
+"cls": "amenity",
+"lat": 26.2733896,
+"lon": -80.2805597,
+"osm": "Space Coast Credit Union, 11505, West Sample Road, Coral Springs, Broward County, Florida, 33065, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 26.2729144,
+"lon": -80.2803668,
+"osm": "11505, West Sample Road, Coral Springs, Broward County, Florida, 33065, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 26.2726263,
+"lon": -80.280994,
+"osm": "11505, West Sample Road, Coral Springs, Broward County, Florida, 33065, United States",
+"type": "house"
+}
+],
+"q|1174 Boulevard St. NE, Orangeburg, SC": [],
+"q|1174 Boulevard St. NE, Orangeburg, SC 29115": [],
+"q|1174 Boulevard Street NE, Orangeburg, SC": [],
+"q|1174 Boulevard Street NE, Orangeburg, SC 29115": [],
+"q|120 Van Nostrand Ave., Englewood Cliffs, NJ": [
+{
+"cls": "place",
+"lat": 40.8686497,
+"lon": -73.9600927,
+"osm": "120, Van Nostrand Avenue, Englewood Cliffs, Bergen County, New Jersey, 07632, United States",
+"type": "house"
+}
+],
+"q|1205 N Atlantic Ave, Cocoa Beach, FL 32931": [
+{
+"cls": "place",
+"lat": 28.3322783,
+"lon": -80.6106926,
+"osm": "1205, North Atlantic Avenue, Cocoa Beach, Brevard County, Florida, 32931, United States",
+"type": "house"
+}
+],
+"q|12080 Hialeah Gardens Blvd, Hialeah Gardens, FL 33018": [
+{
+"cls": "building",
+"lat": 25.8828928,
+"lon": -80.352465,
+"osm": "12080, Hialeah Gardens Boulevard, Hialeah Gardens, Miami-Dade County, Florida, 33018, United States",
+"type": "yes"
+}
+],
+"q|12200 SW 127th Ave, Miami, FL 33186": [
+{
+"cls": "amenity",
+"lat": 25.654484,
+"lon": -80.3999979,
+"osm": "Space Coast Credit Union, Kendall Breeze, 12200, Southwest 127th Avenue, Miami-Dade County, Florida, 33186, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 25.655275,
+"lon": -80.400897,
+"osm": "12200, Southwest 127th Avenue, Miami-Dade County, Florida, 33186, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 25.6552125,
+"lon": -80.3996105,
+"osm": "12200, Southwest 127th Avenue, Miami-Dade County, Florida, 33186, United States",
+"type": "house"
+}
+],
+"q|123 S. Weber St., Colorado Springs, CO 80903": [
+{
+"cls": "amenity",
+"lat": 38.8314763,
+"lon": -104.8197078,
+"osm": "ENT Mountain Bell Service Center, 123, South Weber Street, Historic Uptown, Downtown, Colorado Springs, El Paso County, Colorado, 80903, United States",
+"type": "bank"
+}
+],
+"q|1235 Upper Front St., Binghamton, NY": [
+{
+"cls": "building",
+"lat": 42.1551462,
+"lon": -75.8973777,
+"osm": "1235, Upper Front Street, Hinmans Corners, City of Binghamton, Town of Chenango, Broome County, New York, 13905, United States",
+"type": "retail"
+},
+{
+"cls": "place",
+"lat": 42.1551129,
+"lon": -75.8973605,
+"osm": "1235, Upper Front Street, Hinmans Corners, City of Binghamton, Town of Chenango, Broome County, New York, 13905, United States",
+"type": "house"
+},
+{
+"cls": "amenity",
+"lat": 42.1549603,
+"lon": -75.8972739,
+"osm": "Visions Federal Credit Union, 1235, Upper Front Street, Hinmans Corners, City of Binghamton, Town of Chenango, Broome County, New York, 13905, United States",
+"type": "bank"
+},
+{
+"cls": "amenity",
+"lat": 42.1553248,
+"lon": -75.8973744,
+"osm": "The UPS Store, 1235, Upper Front Street, Hinmans Corners, City of Binghamton, Town of Chenango, Broome County, New York, 13905, United States",
+"type": "post_office"
+}
+],
+"q|126 W. Spruce St., Missoula, MT": [
+{
+"cls": "highway",
+"lat": 46.8765872,
+"lon": -114.0012529,
+"osm": "West Spruce Street, Heart of Missoula, Missoula, Missoula County, Montana, 59807, United States",
+"type": "tertiary"
+}
+],
+"q|126 W. Spruce St., Missoula, MT 59802": [
+{
+"cls": "highway",
+"lat": 46.8742948,
+"lon": -113.9935874,
+"osm": "West Spruce Street, Heart of Missoula, Missoula, Missoula County, Montana, 59807, United States",
+"type": "tertiary"
+}
+],
+"q|126 West Spruce Street, Missoula, MT": [
+{
+"cls": "highway",
+"lat": 46.8765872,
+"lon": -114.0012529,
+"osm": "West Spruce Street, Heart of Missoula, Missoula, Missoula County, Montana, 59807, United States",
+"type": "tertiary"
+}
+],
+"q|126 West Spruce Street, Missoula, MT 59802": [
+{
+"cls": "highway",
+"lat": 46.8742948,
+"lon": -113.9935874,
+"osm": "West Spruce Street, Heart of Missoula, Missoula, Missoula County, Montana, 59807, United States",
+"type": "tertiary"
+}
+],
+"q|12644 W. Indore Place, Littleton, CO 80127": [
+{
+"cls": "amenity",
+"lat": 39.580077,
+"lon": -105.1390258,
+"osm": "Wings Credit Union, 12644, West Indore Place, Littleton, Jefferson County, Colorado, 80127, United States",
+"type": "bank"
+}
+],
+"q|127 Schwenk Drive, Kingston, NY 12401": [
+{
+"cls": "amenity",
+"lat": 41.9365487,
+"lon": -74.0226067,
+"osm": "Ulster Federal Credit Union, 127, Schwenk Drive, Stockade District, City of Kingston, Ulster County, New York, 12401, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 41.9369313,
+"lon": -74.022576,
+"osm": "127, Schwenk Drive, Stockade District, City of Kingston, Ulster County, New York, 12401, United States",
+"type": "house"
+}
+],
+"q|1270 East Butler Rd., Greenville, SC 29607": [
+{
+"cls": "amenity",
+"lat": 34.8184287,
+"lon": -82.2697039,
+"osm": "CPM Federal Credit Union, 1270, East Butler Road, Mauldin, Greenville County, South Carolina, 29607, United States",
+"type": "bank"
+}
+],
+"q|1280 Interquest Parkway, Colorado Springs, CO 80921": [
+{
+"cls": "amenity",
+"lat": 38.9921909,
+"lon": -104.8042106,
+"osm": "Ent Credit Union, 1280, Interquest Parkway, Interquest Marketplace, Colorado Springs, El Paso County, Colorado, 80921, United States",
+"type": "bank"
+}
+],
+"q|1281 Main Street, Windsor, CO 80550": [
+{
+"cls": "building",
+"lat": 40.4792681,
+"lon": -104.9195239,
+"osm": "1281, Main Street, Windsor, Weld County, Colorado, 80550, United States",
+"type": "yes"
+}
+],
+"q|1301 Highland Avenue, Clarkston, WA": [
+{
+"cls": "place",
+"lat": 46.4037078,
+"lon": -117.0591428,
+"osm": "1301, Highland Avenue, Clarkston, Asotin County, Washington, 99403, United States",
+"type": "house"
+}
+],
+"q|1301 Highland Avenue, Clarkston, WA 99403": [
+{
+"cls": "highway",
+"lat": 46.4036485,
+"lon": -117.043243,
+"osm": "Highland Avenue, Clarkston, Asotin County, Washington, 99403, United States",
+"type": "residential"
+},
+{
+"cls": "highway",
+"lat": 46.4036284,
+"lon": -117.0567147,
+"osm": "Highland Avenue, Clarkston, Asotin County, Washington, 99403, United States",
+"type": "secondary"
+}
+],
+"q|13670 Grant St., Thornton, CO 80023": [
+{
+"cls": "amenity",
+"lat": 39.9441754,
+"lon": -104.9818142,
+"osm": "Ent Credit Union, 13670, Grant Street, Thornton, Adams County, Colorado, 80023, United States",
+"type": "bank"
+}
+],
+"q|13793 S Dixie Hwy, Miami, FL 33176": [
+{
+"cls": "place",
+"lat": 25.6419413,
+"lon": -80.3349101,
+"osm": "13793, South Dixie Highway, Palmetto Bay, Miami-Dade County, Florida, 33176, United States",
+"type": "house"
+}
+],
+"q|139 Palm Bay Rd, West Melbourne, FL": [
+{
+"cls": "highway",
+"lat": 28.0352842,
+"lon": -80.6445835,
+"osm": "Palm Bay Road Northeast, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 28.0354935,
+"lon": -80.6617598,
+"osm": "Palm Bay Road Northeast, Hammock Landing, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+}
+],
+"q|139 Palm Bay Rd, West Melbourne, FL 32904": [
+{
+"cls": "highway",
+"lat": 28.0354935,
+"lon": -80.6617598,
+"osm": "Palm Bay Road Northeast, Hammock Landing, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 28.0353879,
+"lon": -80.6520542,
+"osm": "Palm Bay Road Northeast, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+}
+],
+"q|139 Palm Bay Road, West Melbourne, FL": [
+{
+"cls": "highway",
+"lat": 28.0352842,
+"lon": -80.6445835,
+"osm": "Palm Bay Road Northeast, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 28.0354935,
+"lon": -80.6617598,
+"osm": "Palm Bay Road Northeast, Hammock Landing, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+}
+],
+"q|139 Palm Bay Road, West Melbourne, FL 32904": [
+{
+"cls": "highway",
+"lat": 28.0354935,
+"lon": -80.6617598,
+"osm": "Palm Bay Road Northeast, Hammock Landing, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 28.0353879,
+"lon": -80.6520542,
+"osm": "Palm Bay Road Northeast, West Melbourne, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+}
+],
+"q|140 Riverstone Parkway, Canton, GA 30114": [
+{
+"cls": "place",
+"lat": 34.2438211,
+"lon": -84.4911334,
+"osm": "140, Riverstone Parkway, North Canton, Canton, Cherokee County, Georgia, 30114, United States",
+"type": "house"
+}
+],
+"q|140 Speedwell Ave., Morris Plains, NJ": [
+{
+"cls": "amenity",
+"lat": 40.8190984,
+"lon": -74.4825435,
+"osm": "Visions Federal Credit Union, 140, Speedwell Avenue, Morris Plains, Morris County, New Jersey, 07950, United States",
+"type": "bank"
+}
+],
+"q|141 Clinton Ave., Cortland, NY": [
+{
+"cls": "amenity",
+"lat": 42.6059725,
+"lon": -76.1683082,
+"osm": "Visions Federal Credit Union, 141, Clinton Avenue, District 1, Ward 7, City of Cortland, Cortland County, New York, 13045, United States",
+"type": "bank"
+}
+],
+"q|1445 Hwy 101 South, Greer, SC 29651": [
+{
+"cls": "place",
+"lat": 34.9013384,
+"lon": -82.1703002,
+"osm": "1445, Highway 101 South, Greer, Spartanburg County, South Carolina, 29651, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 34.9016332,
+"lon": -82.1700385,
+"osm": "1445, Highway 101 South, Greer, Spartanburg County, South Carolina, 29651, United States",
+"type": "house"
+}
+],
+"q|145 N. Main St., Belle Glade, FL": [
+{
+"cls": "highway",
+"lat": 26.7025395,
+"lon": -80.7169298,
+"osm": "North Main Street, Belle Glade, Palm Beach County, Florida, 33493, United States",
+"type": "residential"
+},
+{
+"cls": "highway",
+"lat": 26.6913401,
+"lon": -80.6678781,
+"osm": "Main Street, Belle Glade, Palm Beach County, Florida, 33430, United States",
+"type": "trunk"
+}
+],
+"q|145 N. Main St., Belle Glade, FL 33430": [
+{
+"cls": "highway",
+"lat": 26.6953884,
+"lon": -80.6677553,
+"osm": "Main Street, Belle Glade, Palm Beach County, Florida, 33430, United States",
+"type": "trunk"
+}
+],
+"q|145 North Main Street, Belle Glade, FL": [
+{
+"cls": "highway",
+"lat": 26.7025395,
+"lon": -80.7169298,
+"osm": "North Main Street, Belle Glade, Palm Beach County, Florida, 33493, United States",
+"type": "residential"
+}
+],
+"q|145 North Main Street, Belle Glade, FL 33430": [
+{
+"cls": "highway",
+"lat": 26.7025395,
+"lon": -80.7169298,
+"osm": "North Main Street, Belle Glade, Palm Beach County, Florida, 33493, United States",
+"type": "residential"
+}
+],
+"q|1461 East Main Street, Spartanburg, SC 29307": [
+{
+"cls": "amenity",
+"lat": 34.9633145,
+"lon": -81.89977,
+"osm": "Founders Federal Credit Union, 1461, East Main Street, Spartanburg, Spartanburg County, South Carolina, 29307, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 34.9166282,
+"lon": -82.1104664,
+"osm": "1461, East Main Street, Duncan, Spartanburg County, South Carolina, 29334, United States",
+"type": "house"
+}
+],
+"q|1495 Martin Luther King Blvd, Melbourne, FL 32901": [
+{
+"cls": "place",
+"lat": 28.085404,
+"lon": -80.6269464,
+"osm": "1495, Dr. Martin Luther King Junior Boulevard, Melbourne, Brevard County, Florida, 32901, United States",
+"type": "house"
+}
+],
+"q|1498 NE 2nd Avenue, Miami, FL 33132": [
+{
+"cls": "place",
+"lat": 25.7892806,
+"lon": -80.1909299,
+"osm": "1498, Northeast 2nd Avenue, Miami, Miami-Dade County, Florida, 33132, United States",
+"type": "house"
+}
+],
+"q|1499 Park Central Drive, Highlands Ranch, CO 80129": [
+{
+"cls": "place",
+"lat": 39.553878,
+"lon": -105.005506,
+"osm": "1499, Park Central Street, Chroma Apartments, Highlands Ranch, Douglas County, Colorado, 80129, United States",
+"type": "house"
+}
+],
+"q|1510 E. Cheyenne Mountain Blvd., Colorado Springs, CO 80906": [
+{
+"cls": "amenity",
+"lat": 38.7911775,
+"lon": -104.8009489,
+"osm": "ENT Credit Union, 1510, East Cheyenne Mountain Boulevard, Cheyenne Mountain Center, Colorado Springs, El Paso County, Colorado, 80906, United States",
+"type": "bank"
+}
+],
+"q|1514 Woodlawn Drive, Baltimore, MD 21207": [
+{
+"cls": "amenity",
+"lat": 39.3105745,
+"lon": -76.7354509,
+"osm": "Securityplus Federal Credit Union, 1514, Woodlawn Drive, Gwynn Oak, Woodlawn, Baltimore County, Maryland, 21207, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 39.306389,
+"lon": -76.7342476,
+"osm": "1514, Woodlawn Drive, Gwynn Oak, Woodlawn, Baltimore County, Maryland, 21207, United States",
+"type": "house"
+}
+],
+"q|152 Malabar Rd, Palm Bay, FL 32907": [
+{
+"cls": "place",
+"lat": 27.998955,
+"lon": -80.6742178,
+"osm": "152, Malabar Road Southwest, The Falls, Palm Bay, Brevard County, Florida, 32907, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 27.9991637,
+"lon": -80.6693786,
+"osm": "152, Malabar Road Southeast, Palm Bay, Brevard County, Florida, 32907, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 27.9988797,
+"lon": -80.669797,
+"osm": "152, Malabar Road Southeast, Palm Bay, Brevard County, Florida, 32907, United States",
+"type": "house"
+},
+{
+"cls": "highway",
+"lat": 27.9986271,
+"lon": -80.636754,
+"osm": "Malabar Road, Palm Bay, Brevard County, Florida, 32907, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 27.9984784,
+"lon": -80.6312291,
+"osm": "Malabar Road, Palm Bay, Brevard County, Florida, 32905, United States",
+"type": "secondary"
+}
+],
+"q|1545 Bluff City Highway, Bristol, TN 37620": [
+{
+"cls": "place",
+"lat": 36.5566658,
+"lon": -82.212123,
+"osm": "1545, Bluff City Highway, Marlyn Hills, Bristol, Sullivan County, East Tennessee, Tennessee, 37620, United States",
+"type": "house"
+}
+],
+"q|15740 Pines Blvd, Pembroke Pines, FL 33027": [
+{
+"cls": "place",
+"lat": 26.0074745,
+"lon": -80.3588215,
+"osm": "15740, Pines Boulevard, Pembroke Pines, Broward County, Florida, 33027, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 26.007849,
+"lon": -80.3558998,
+"osm": "15740, Pines Boulevard, Pembroke Pines, Broward County, Florida, 33027, United States",
+"type": "house"
+}
+],
+"q|1587 S Woodland Blvd, Deland, FL 32720": [
+{
+"cls": "place",
+"lat": 29.0002094,
+"lon": -81.301972,
+"osm": "1587, South Woodland Boulevard, DeLand, Volusia County, Florida, 32720, United States",
+"type": "house"
+}
+],
+"q|15900 Miramar Pkwy, Miramar, FL 33027": [
+{
+"cls": "place",
+"lat": 25.9787742,
+"lon": -80.3586688,
+"osm": "15900, Miramar Parkway, Miramar, Broward County, Florida, 33027, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 25.978431,
+"lon": -80.35661,
+"osm": "15900, Miramar Parkway, Miramar, Broward County, Florida, 33027, United States",
+"type": "house"
+}
+],
+"q|1595 N Federal Hwy, Fort Lauderdale, FL 33304": [
+{
+"cls": "place",
+"lat": 26.1489441,
+"lon": -80.1196326,
+"osm": "1595, North Federal Highway, Bay Harbor, Fort Lauderdale, Broward County, Florida, 33304, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 26.1485987,
+"lon": -80.1200445,
+"osm": "1595, North Federal Highway, Bay Harbor, Fort Lauderdale, Broward County, Florida, 33304, United States",
+"type": "house"
+}
+],
+"q|16 W 5th Street, Tonasket, WA 98855": [
+{
+"cls": "amenity",
+"lat": 48.7042443,
+"lon": -119.4413589,
+"osm": "P1FCU, 16, West 5th Street, Tonasket, Okanogan County, Washington, 98855, United States",
+"type": "bank"
+}
+],
+"q|16050 Old Forest Point, Monument, CO 80132": [
+{
+"cls": "place",
+"lat": 39.0670814,
+"lon": -104.8485974,
+"osm": "16050, Old Forest Point, Monument, El Paso County, Colorado, 80132, United States",
+"type": "house"
+}
+],
+"q|1631 County Rd. 64, Horseheads, NY": [
+{
+"cls": "amenity",
+"lat": 42.1590686,
+"lon": -76.8545631,
+"osm": "Buffalo Wild Wings, 1631, County Road 64, Town of Horseheads, Chemung County, New York, 14845, United States",
+"type": "restaurant"
+},
+{
+"cls": "amenity",
+"lat": 42.1590448,
+"lon": -76.8546964,
+"osm": "Visions Federal Credit Union, 1631, County Road 64, Town of Horseheads, Chemung County, New York, 14845, United States",
+"type": "bank"
+}
+],
+"q|16320 Kensington Drive, Sugar Land, TX 77479": [
+{
+"cls": "amenity",
+"lat": 29.5975,
+"lon": -95.62953,
+"osm": "Houston Federal Credit Union, 16320, Kensington Drive, Sugar Land, Fort Bend County, Texas, 77479, United States",
+"type": "bank"
+}
+],
+"q|16460 SW 304th Street, Homestead, FL 33033": [
+{
+"cls": "building",
+"lat": 25.4839042,
+"lon": -80.4581995,
+"osm": "16460, Southwest 304th Street, Homestead, Miami-Dade County, Florida, 33033, United States",
+"type": "yes"
+}
+],
+"q|165 Brighton Park Blvd., Summerville, SC 29486": [
+{
+"cls": "place",
+"lat": 33.0429531,
+"lon": -80.1413044,
+"osm": "165, Brighton Park Boulevard, Spring Lake Village, Nexton, Summerville, Berkeley County, South Carolina, 29486, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 33.043104,
+"lon": -80.142354,
+"osm": "165, Brighton Park Boulevard, Spring Lake Village, Nexton, Summerville, Berkeley County, South Carolina, 29486, United States",
+"type": "house"
+}
+],
+"q|1650 John B. White Sr. Boulevard, Spartanburg, SC 29301": [
+{
+"cls": "amenity",
+"lat": 34.9236643,
+"lon": -81.982346,
+"osm": "Founders Federal Credit Union, 1650, John B White Sr Boulevard, Spartanburg, Spartanburg County, South Carolina, 29301, United States",
+"type": "bank"
+}
+],
+"q|1672 NE Miami Gardens Dr, North Miami Beach, FL 33179": [
+{
+"cls": "amenity",
+"lat": 25.9446764,
+"lon": -80.167007,
+"osm": "Space Coast Credit Union, 1672, Northeast Miami Gardens Drive, Miami, Miami-Dade County, Florida, 33179, United States",
+"type": "bank"
+}
+],
+"q|1700 Hover Street, Longmont, CO": [
+{
+"cls": "highway",
+"lat": 40.1981361,
+"lon": -105.1310539,
+"osm": "Hover Street, Longmont, Boulder County, Colorado, 80501, United States",
+"type": "primary"
+}
+],
+"q|1700 Hover Street, Longmont, CO 80501": [
+{
+"cls": "highway",
+"lat": 40.1981361,
+"lon": -105.1310539,
+"osm": "Hover Street, Longmont, Boulder County, Colorado, 80501, United States",
+"type": "primary"
+}
+],
+"q|1727 Topaz Dr., Loveland, CO 80537": [
+{
+"cls": "building",
+"lat": 40.4070264,
+"lon": -105.0522277,
+"osm": "1727, Topaz Drive, Browns Corner, Loveland, Larimer County, Colorado, 80537, United States",
+"type": "yes"
+},
+{
+"cls": "amenity",
+"lat": 40.4069879,
+"lon": -105.0522625,
+"osm": "Ent Credit Union, 1727, Topaz Drive, Browns Corner, Loveland, Larimer County, Colorado, 80537, United States",
+"type": "bank"
+}
+],
+"q|17500 S. Dixie Highway, Palmetto Bay, FL 33157": [
+{
+"cls": "place",
+"lat": 25.6073923,
+"lon": -80.348309,
+"osm": "17500, South Dixie Highway, East Perrine, Palmetto Bay, Miami-Dade County, Florida, 33157, United States",
+"type": "house"
+}
+],
+"q|1760 Market St., Philadelphia, PA 19103": [
+{
+"cls": "place",
+"lat": 39.9530095,
+"lon": -75.1693829,
+"osm": "1760, Market Street, Rittenhouse Square, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19103, United States",
+"type": "house"
+},
+{
+"cls": "building",
+"lat": 39.9528155,
+"lon": -75.1699052,
+"osm": "1760, Market Street, Logan Square, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19139, United States",
+"type": "commercial"
+}
+],
+"q|1788 Dunlawton Ave, Port Orange, FL 32127": [
+{
+"cls": "amenity",
+"lat": 29.1092887,
+"lon": -81.0255815,
+"osm": "Space Credit Union, 1788, Dunlawton Avenue, Port Orange, Volusia County, Florida, 32127, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 29.1086577,
+"lon": -81.0267456,
+"osm": "1788, Dunlawton Avenue, Port Orange, Volusia County, Florida, 32127, United States",
+"type": "house"
+}
+],
+"q|179 E. Ridgewood Ave., Ridgewood, NJ": [
+{
+"cls": "place",
+"lat": 40.9792501,
+"lon": -74.1158059,
+"osm": "179, East Ridgewood Avenue, Downtown Ridgewood, Ridgewood, Bergen County, New Jersey, 07450, United States",
+"type": "house"
+}
+],
+"q|18700 Cottonwood Drive, Parker, CO 80138": [
+{
+"cls": "amenity",
+"lat": 39.5581129,
+"lon": -104.7739498,
+"osm": "Ent Credit Union, 18700, Cottonwood Drive, Parker, Douglas County, Colorado, 80138, United States",
+"type": "bank"
+}
+],
+"q|18701 Hampden Ave., Aurora, CO 80013": [
+{
+"cls": "place",
+"lat": 39.653303,
+"lon": -104.7698372,
+"osm": "18701, East Hampden Avenue, Seven Hills, Aurora, Arapahoe County, Colorado, 80013, United States",
+"type": "house"
+}
+],
+"q|18975 NW 2nd Avenue, Miami, FL 33169": [
+{
+"cls": "building",
+"lat": 25.9487765,
+"lon": -80.2048827,
+"osm": "18975, Northwest 2nd Avenue, Norland, Miami Gardens, Miami-Dade County, Florida, 33169, United States",
+"type": "yes"
+},
+{
+"cls": "amenity",
+"lat": 25.9488193,
+"lon": -80.2049021,
+"osm": "EdFed, 18975, Northwest 2nd Avenue, Norland, Miami Gardens, Miami-Dade County, Florida, 33169, United States",
+"type": "bank"
+}
+],
+"q|190 S. Wilcox St., Castle Rock, CO 80104": [
+{
+"cls": "place",
+"lat": 39.3669098,
+"lon": -104.8615925,
+"osm": "190, South Wilcox Street, Castle Rock, Douglas County, Colorado, 80104, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 39.3674817,
+"lon": -104.8613267,
+"osm": "190, South Wilcox Street, Castle Rock, Douglas County, Colorado, 80104, United States",
+"type": "house"
+}
+],
+"q|1900 Woodward St, Austin, TX 78741": [
+{
+"cls": "amenity",
+"lat": 30.2195482,
+"lon": -97.7433921,
+"osm": "Austin FCU, 1900, Woodward Street, Parker Lane, Austin, Travis County, Texas, 78741, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 30.219528,
+"lon": -97.743784,
+"osm": "1900, Woodward Street, Parker Lane, Austin, Travis County, Texas, 78741, United States",
+"type": "house"
+}
+],
+"q|1920 Cheney Hwy, Titusville, FL 32780": [
+{
+"cls": "place",
+"lat": 28.5575469,
+"lon": -80.8238057,
+"osm": "1920, Cheney Highway, Titusville, Brevard County, Florida, 32780, United States",
+"type": "house"
+}
+],
+"q|19455 S Dixie Hwy, Cutler Bay, FL 33157": [
+{
+"cls": "amenity",
+"lat": 25.586846,
+"lon": -80.3609566,
+"osm": "Truist, 19455, South Dixie Highway, Cutler Bay, Miami-Dade County, Florida, 33157, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 25.5849868,
+"lon": -80.3633553,
+"osm": "19455, South Dixie Highway, Cutler Bay, Miami-Dade County, Florida, 33157, United States",
+"type": "house"
+}
+],
+"q|199 W. Girard Ave., Philadelphia, PA 19123": [
+{
+"cls": "place",
+"lat": 39.969566,
+"lon": -75.139397,
+"osm": "199, West Girard Avenue, Olde Kensington, North Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19123, United States",
+"type": "house"
+}
+],
+"q|20 S Wickham Rd, Melbourne, FL 32904": [
+{
+"cls": "amenity",
+"lat": 28.1063802,
+"lon": -80.6736646,
+"osm": "Space Coast Credit Union, 20, South Wickham Road, Melbourne, Brevard County, Florida, 32904, United States",
+"type": "bank"
+},
+{
+"cls": "office",
+"lat": 28.106404,
+"lon": -80.6738435,
+"osm": "Space Coast Credit Union Operation Center, 20, South Wickham Road, Melbourne, Brevard County, Florida, 32904, United States",
+"type": "yes"
+}
+],
+"q|200 Bill France Blvd, Daytona Beach, FL 32114": [
+{
+"cls": "amenity",
+"lat": 29.1956257,
+"lon": -81.0689171,
+"osm": "Space Coast Credit Union, 200, Bill France Boulevard, Daytona Beach, Volusia County, Florida, 32114, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 29.195408,
+"lon": -81.068256,
+"osm": "200, Bill France Boulevard, Daytona Beach, Volusia County, Florida, 32114, United States",
+"type": "house"
+}
+],
+"q|201 South Main Street, Marion, KY 42064": [
+{
+"cls": "amenity",
+"lat": 37.3321422,
+"lon": -88.0817227,
+"osm": "Farmers Bank and Trust, 201, South Main Street, Marion, Crittenden County, Kentucky, 42064, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 37.3324093,
+"lon": -88.0813145,
+"osm": "201, South Main Street, Marion, Crittenden County, Kentucky, 42064, United States",
+"type": "house"
+}
+],
+"q|2018 Prairie Center Parkway, Brighton, CO 80601": [
+{
+"cls": "place",
+"lat": 39.9566054,
+"lon": -104.776356,
+"osm": "2018, Prairie Center Parkway, Brighton, Adams County, Colorado, 80601, United States",
+"type": "house"
+}
+],
+"q|20395 NW 2nd Ave, Miami, FL 33169": [
+{
+"cls": "place",
+"lat": 25.9626131,
+"lon": -80.2054277,
+"osm": "20395, Northwest 2nd Avenue, Andover Golf Estates, Miami Gardens, Miami-Dade County, Florida, 33169, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 25.9621474,
+"lon": -80.2059116,
+"osm": "20395, Northwest 2nd Avenue, Andover Golf Estates, Miami Gardens, Miami-Dade County, Florida, 33169, United States",
+"type": "house"
+}
+],
+"q|20437 State Road 7, Boca Raton, FL 33498": [
+{
+"cls": "amenity",
+"lat": 26.3699115,
+"lon": -80.2062585,
+"osm": "Panera Bread, 20437, State Road 7, Mission Bay, Boca Raton, Palm Beach County, Florida, 33498, United States",
+"type": "fast_food"
+},
+{
+"cls": "amenity",
+"lat": 26.3700096,
+"lon": -80.206244,
+"osm": "Teriyaki Madness, 20437, State Road 7, Mission Bay, Boca Raton, Palm Beach County, Florida, 33498, United States",
+"type": "fast_food"
+}
+],
+"q|2100 Hwy A1A, Indian Harbour Beach, FL 32937": [
+{
+"cls": "place",
+"lat": 28.14478,
+"lon": -80.582693,
+"osm": "2100, Highway A1A, Indian Harbour Beach, Brevard County, Florida, 32937, United States",
+"type": "house"
+}
+],
+"q|211 Patewood Drive, Greenville, SC 29615": [
+{
+"cls": "building",
+"lat": 34.8556517,
+"lon": -82.3256131,
+"osm": "211, Patewood Drive, Greenville, Greenville County, South Carolina, 29615, United States",
+"type": "yes"
+}
+],
+"q|2121 Elmira St., Sayre, PA": [],
+"q|2121 Elmira Street, Sayre, PA": [],
+"q|21550 S.H. 249, Houston, TX": [],
+"q|21550 S.H. 249, Houston, TX 77070": [],
+"q|21550 State Highway 249, Houston, TX": [],
+"q|21550 State Highway 249, Houston, TX 77070": [],
+"q|216 West Main Street, Salem, KY 42078": [
+{
+"cls": "amenity",
+"lat": 37.2639594,
+"lon": -88.246978,
+"osm": "Farmers Bank and Trust, 216, West Main Street, Salem, Livingston County, Kentucky, 42078, United States",
+"type": "bank"
+}
+],
+"q|2215 North Main Street, Madisonville, KY 42431": [
+{
+"cls": "amenity",
+"lat": 37.3575735,
+"lon": -87.4980226,
+"osm": "Farmers Bank and Trust, 2215, North Main Street, Madisonville, Hopkins County, Kentucky, 42431, United States",
+"type": "bank"
+}
+],
+"q|2226 South Congress Ave., West Palm Beach, FL": [
+{
+"cls": "highway",
+"lat": 26.7113384,
+"lon": -80.0855789,
+"osm": "South Congress Avenue, West Palm Beach, Palm Beach County, Florida, 33409, United States",
+"type": "tertiary"
+}
+],
+"q|2226 South Congress Ave., West Palm Beach, FL 33406": [
+{
+"cls": "highway",
+"lat": 26.7068724,
+"lon": -80.0864984,
+"osm": "South Congress Avenue, West Palm Beach, Palm Beach County, Florida, 33409, United States",
+"type": "tertiary"
+}
+],
+"q|2226 South Congress Avenue, West Palm Beach, FL": [
+{
+"cls": "highway",
+"lat": 26.7113384,
+"lon": -80.0855789,
+"osm": "South Congress Avenue, West Palm Beach, Palm Beach County, Florida, 33409, United States",
+"type": "tertiary"
+}
+],
+"q|2226 South Congress Avenue, West Palm Beach, FL 33406": [
+{
+"cls": "highway",
+"lat": 26.7068724,
+"lon": -80.0864984,
+"osm": "South Congress Avenue, West Palm Beach, Palm Beach County, Florida, 33409, United States",
+"type": "tertiary"
+}
+],
+"q|2237 34th St., Missoula, MT 59801": [
+{
+"cls": "place",
+"lat": 46.8377968,
+"lon": -114.0327943,
+"osm": "2237, 34th Street, Missoula, Missoula County, Montana, 59801, United States",
+"type": "house"
+}
+],
+"q|2310 SW 27th Avenue, Miami, FL 33145": [
+{
+"cls": "place",
+"lat": 25.748004,
+"lon": -80.23824,
+"osm": "2310, Southwest 27th Avenue, Silver Bluff Estates, Miami, Miami-Dade County, Florida, 33145, United States",
+"type": "house"
+}
+],
+"q|232 Ennis Lane, Towanda, PA": [
+{
+"cls": "place",
+"lat": 41.7664212,
+"lon": -76.4222194,
+"osm": "232, Ennis Lane, East Towanda, Wysox, Wysox Township, Bradford County, Pennsylvania, 18848, United States",
+"type": "house"
+}
+],
+"q|23350 E. Smoky Hill Road, Aurora, CO 80016": [
+{
+"cls": "amenity",
+"lat": 39.6013318,
+"lon": -104.7162764,
+"osm": "Ent Credit Union, 23350, East Smoky Hill Road, Aurora, Arapahoe County, Colorado, 80016, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 39.5990316,
+"lon": -104.7095378,
+"osm": "23350, East Smoky Hill Road, Aurora, Arapahoe County, Colorado, 80016, United States",
+"type": "house"
+}
+],
+"q|2336 N. Wahsatch Ave., Colorado Springs, CO 80907": [
+{
+"cls": "place",
+"lat": 38.8664563,
+"lon": -104.8170468,
+"osm": "2336, North Wahsatch Avenue, Bonnyville, Kitty Hawk/Bonnieville, Colorado Springs, El Paso County, Colorado, 80907, United States",
+"type": "house"
+}
+],
+"q|24 McKinley Ave., Endicott, NY": [
+{
+"cls": "amenity",
+"lat": 42.1039869,
+"lon": -76.0449027,
+"osm": "Visions Federal Credit Union, 24, McKinley Avenue, Village of Endicott, Town of Union, Broome County, New York, 13760, United States",
+"type": "bank"
+}
+],
+"q|240 East Blackstock Rd., Spartanburg, SC 29301": [
+{
+"cls": "building",
+"lat": 34.924664,
+"lon": -81.9879429,
+"osm": "240, East Blackstock Road, Spartanburg, Spartanburg County, South Carolina, 29301, United States",
+"type": "yes"
+}
+],
+"q|243 N. College Avenue, Fort Collins, CO 80524": [
+{
+"cls": "place",
+"lat": 40.5897204,
+"lon": -105.0768296,
+"osm": "243, North College Avenue, River Rock Cohousing, Fort Collins, Larimer County, Colorado, 80524, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 40.5897141,
+"lon": -105.0771924,
+"osm": "243, North College Avenue, River Rock Cohousing, Fort Collins, Larimer County, Colorado, 80524, United States",
+"type": "house"
+}
+],
+"q|2477 Marksheffel Rd., Colorado Springs, CO": [
+{
+"cls": "highway",
+"lat": 38.8190415,
+"lon": -104.6778737,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80929, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8305987,
+"lon": -104.6825973,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80970, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9381607,
+"lon": -104.6786216,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80912, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9458631,
+"lon": -104.6782531,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80912, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 38.9034812,
+"lon": -104.6830726,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+}
+],
+"q|2477 Marksheffel Rd., Colorado Springs, CO 80951": [
+{
+"cls": "highway",
+"lat": 38.8544482,
+"lon": -104.6827105,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80951, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8475245,
+"lon": -104.6827906,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80970, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8894274,
+"lon": -104.682658,
+"osm": "Marksheffel Road, Banning Lewis Ranch, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8957116,
+"lon": -104.682914,
+"osm": "Marksheffel Road, Windermere, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9018573,
+"lon": -104.6830219,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+}
+],
+"q|2477 Marksheffel Road, Colorado Springs, CO": [
+{
+"cls": "highway",
+"lat": 38.8190415,
+"lon": -104.6778737,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80929, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9336892,
+"lon": -104.6829684,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80912, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9114278,
+"lon": -104.6827375,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9419774,
+"lon": -104.6781525,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80912, United States",
+"type": "secondary"
+}
+],
+"q|2477 Marksheffel Road, Colorado Springs, CO 80951": [
+{
+"cls": "highway",
+"lat": 38.8544482,
+"lon": -104.6827105,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80951, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8475245,
+"lon": -104.6827906,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80970, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8894274,
+"lon": -104.682658,
+"osm": "Marksheffel Road, Banning Lewis Ranch, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.8957116,
+"lon": -104.682914,
+"osm": "Marksheffel Road, Windermere, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 38.9018573,
+"lon": -104.6830219,
+"osm": "Marksheffel Road, Colorado Springs, El Paso County, Colorado, 80938, United States",
+"type": "primary"
+}
+],
+"q|248 Broadway, Methuen, MA 01844": [
+{
+"cls": "amenity",
+"lat": 42.7259921,
+"lon": -71.1860071,
+"osm": "248, Broadway, Methuen, Essex County, Massachusetts, 01844, United States",
+"type": "bank"
+}
+],
+"q|2500 S University Dr, Miramar, FL 33025": [
+{
+"cls": "place",
+"lat": 25.9871336,
+"lon": -80.2472409,
+"osm": "2500, South University Drive, Miramar, Broward County, Florida, 33025, United States",
+"type": "house"
+}
+],
+"q|2531 Vestal Parkway East, Vestal, NY": [
+{
+"cls": "building",
+"lat": 42.0956908,
+"lon": -76.0073447,
+"osm": "2531, Vestal Parkway East, Town Square Mall, Town of Vestal, Broome County, New York, 13850, United States",
+"type": "yes"
+},
+{
+"cls": "place",
+"lat": 42.0946498,
+"lon": -76.0088187,
+"osm": "2531, Vestal Parkway East, Town of Vestal, Broome County, New York, 13850, United States",
+"type": "house"
+}
+],
+"q|26 Day Hollow Rd., Owego, NY": [
+{
+"cls": "building",
+"lat": 42.09435,
+"lon": -76.219306,
+"osm": "26, Day Hollow Road, Price Home, Town of Owego, Tioga County, New York, 13827, United States",
+"type": "yes"
+}
+],
+"q|2684 LPGA Blvd, Daytona Beach, FL 32124": [
+{
+"cls": "place",
+"lat": 29.2158034,
+"lon": -81.1129897,
+"osm": "2684, LPGA Boulevard, Daytona Beach, Volusia County, Florida, 32124, United States",
+"type": "house"
+}
+],
+"q|2690 Enterprise Rd, Orange City, FL 32763": [
+{
+"cls": "place",
+"lat": 28.9096181,
+"lon": -81.2911883,
+"osm": "2690, Enterprise Road, Orange City, Volusia County, Florida, 32763, United States",
+"type": "house"
+},
+{
+"cls": "building",
+"lat": 28.9091711,
+"lon": -81.2915943,
+"osm": "2690, Enterprise Road, Orange City, Volusia County, Florida, 32763, United States",
+"type": "yes"
+}
+],
+"q|27 N. 7th Street, Allentown, PA": [
+{
+"cls": "amenity",
+"lat": 40.6031158,
+"lon": -75.4718702,
+"osm": "Queen City BBQ, 27, North 7th Street, Center City, 7th Street, Allentown, Lehigh County, Pennsylvania, 18101, United States",
+"type": "restaurant"
+},
+{
+"cls": "amenity",
+"lat": 40.6032143,
+"lon": -75.4715335,
+"osm": "Downtown Allentown Market, 27, North 7th Street, Center City, 7th Street, Allentown, Lehigh County, Pennsylvania, 18101, United States",
+"type": "marketplace"
+}
+],
+"q|2800 Prairie Ave., Pueblo, CO 81005": [
+{
+"cls": "place",
+"lat": 38.219789,
+"lon": -104.64363,
+"osm": "2800, South Prairie Avenue, Pueblo, Pueblo County, Colorado, 81005, United States",
+"type": "house"
+}
+],
+"q|2910 Prospect Ave., Helena, MT 59601": [
+{
+"cls": "amenity",
+"lat": 46.5917675,
+"lon": -111.9876718,
+"osm": "Vocal Credit Union, 2910, Prospect Avenue, Helena, Lewis and Clark County, Montana, 59601, United States",
+"type": "bank"
+}
+],
+"q|300 W. 5th St., Pueblo, CO": [
+{
+"cls": "boundary",
+"lat": 38.263995,
+"lon": -104.6141867,
+"osm": "Pueblo, Pueblo County, Colorado, United States",
+"type": "administrative"
+},
+{
+"cls": "boundary",
+"lat": 38.187635,
+"lon": -104.5350145,
+"osm": "Pueblo County, Colorado, United States",
+"type": "administrative"
+}
+],
+"q|300 W. 5th St., Pueblo, CO 81003": [
+{
+"cls": "boundary",
+"lat": 38.263995,
+"lon": -104.6141867,
+"osm": "Pueblo, Pueblo County, Colorado, United States",
+"type": "administrative"
+},
+{
+"cls": "boundary",
+"lat": 38.187635,
+"lon": -104.5350145,
+"osm": "Pueblo County, Colorado, United States",
+"type": "administrative"
+}
+],
+"q|300 West 5th Street, Pueblo, CO 81003": [
+{
+"cls": "place",
+"lat": 38.271478,
+"lon": -104.61025,
+"osm": "300, West 5th Street, Pueblo, Pueblo County, Colorado, 81003, United States",
+"type": "house"
+}
+],
+"q|3003 W. Colorado Ave., Colorado Springs, CO 80904": [
+{
+"cls": "place",
+"lat": 38.8517621,
+"lon": -104.8703376,
+"osm": "3003, West Colorado Avenue, Old Colorado City, Colorado Springs, El Paso County, Colorado, 80904, United States",
+"type": "house"
+}
+],
+"q|303 N. Main St., Elmira, NY": [
+{
+"cls": "building",
+"lat": 42.0901099,
+"lon": -76.8091727,
+"osm": "303, North Main Street, City of Elmira, Chemung County, New York, 14901, United States",
+"type": "retail"
+},
+{
+"cls": "amenity",
+"lat": 42.0899176,
+"lon": -76.8091217,
+"osm": "Subway, 303, North Main Street, City of Elmira, Chemung County, New York, 14901, United States",
+"type": "fast_food"
+},
+{
+"cls": "amenity",
+"lat": 42.0904863,
+"lon": -76.808761,
+"osm": "Visions Federal Credit Union, 303, North Main Street, City of Elmira, Chemung County, New York, 14901, United States",
+"type": "bank"
+},
+{
+"cls": "amenity",
+"lat": 42.0897813,
+"lon": -76.8092063,
+"osm": "Vincenzo\u2019s Pizzeria, 303, North Main Street, City of Elmira, Chemung County, New York, 14901, United States",
+"type": "restaurant"
+},
+{
+"cls": "amenity",
+"lat": 42.0903691,
+"lon": -76.8088445,
+"osm": "Greater Southern Tier BOCES, 303, North Main Street, City of Elmira, Chemung County, New York, 14901, United States",
+"type": "social_facility"
+}
+],
+"q|30465 N Roberts Road, Athol, ID": [],
+"q|30465 N Roberts Road, Athol, ID 83801": [],
+"q|3048 Eagle Drive, Woodstock, GA 30189": [
+{
+"cls": "place",
+"lat": 34.1123473,
+"lon": -84.5584365,
+"osm": "3048, Eagle Drive, Woodstock, Cherokee County, Georgia, 30189, United States",
+"type": "house"
+}
+],
+"q|307 Harrison Bridge Rd., Simpsonville, SC 29680": [
+{
+"cls": "place",
+"lat": 34.7055451,
+"lon": -82.2535226,
+"osm": "307, Harrison Bridge Road, Simpsonville, Greenville County, South Carolina, 29680, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 34.705439,
+"lon": -82.253123,
+"osm": "307, Harrison Bridge Road, Simpsonville, Greenville County, South Carolina, 29680, United States",
+"type": "house"
+}
+],
+"q|3125 Jet Wing Dr., Colorado Springs, CO 80916": [
+{
+"cls": "amenity",
+"lat": 38.7869749,
+"lon": -104.7535003,
+"osm": "ENT Credit Union, 3125, Jet Wing Drive, Colorado Springs, El Paso County, Colorado, 80916, United States",
+"type": "bank"
+}
+],
+"q|3336 Clark Street, Alamosa, CO 81101": [
+{
+"cls": "place",
+"lat": 37.4803126,
+"lon": -105.9046862,
+"osm": "3336, Clark Street, Alamosa, Alamosa County, Colorado, 81101, United States",
+"type": "house"
+}
+],
+"q|3481 Trask Parkway, Beaufort, SC 29906": [
+{
+"cls": "place",
+"lat": 32.4507174,
+"lon": -80.7316836,
+"osm": "3481, Trask Parkway, Beaufort, Beaufort County, South Carolina, 29906, United States",
+"type": "house"
+},
+{
+"cls": "amenity",
+"lat": 32.4523252,
+"lon": -80.731575,
+"osm": "CPM Federal Credit Union, 3481, Trask Parkway, Beaufort, Beaufort County, South Carolina, 29904, United States",
+"type": "bank"
+}
+],
+"q|35 Poplar Springs Road, Ringgold, GA 30736": [
+{
+"cls": "amenity",
+"lat": 34.9059251,
+"lon": -85.1313633,
+"osm": "Tennessee Valley Federal Credit Union, 35, Poplar Springs Road, Ringgold, Catoosa County, Georgia, 30736, United States",
+"type": "bank"
+}
+],
+"q|3920 Erie St. South, Massillon, OH": [
+{
+"cls": "highway",
+"lat": 40.786398,
+"lon": -81.5182187,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44646, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.7929438,
+"lon": -81.5214705,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.795107,
+"lon": -81.5225489,
+"osm": "Erie Street South, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.7955415,
+"lon": -81.5227605,
+"osm": "Erie Street South, Fourth Street Historic District, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+}
+],
+"q|3920 Erie St. South, Massillon, OH 44646": [
+{
+"cls": "highway",
+"lat": 40.773224,
+"lon": -81.5152246,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44646, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.796254,
+"lon": -81.5231161,
+"osm": "Erie Street South, Fourth Street Historic District, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.795107,
+"lon": -81.5225489,
+"osm": "Erie Street South, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.7929438,
+"lon": -81.5214705,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+}
+],
+"q|3920 Erie Street South, Massillon, OH": [
+{
+"cls": "highway",
+"lat": 40.7929438,
+"lon": -81.5214705,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.795107,
+"lon": -81.5225489,
+"osm": "Erie Street South, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.796254,
+"lon": -81.5231161,
+"osm": "Erie Street South, Fourth Street Historic District, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.7814516,
+"lon": -81.516102,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44646, United States",
+"type": "secondary"
+}
+],
+"q|3920 Erie Street South, Massillon, OH 44646": [
+{
+"cls": "highway",
+"lat": 40.773224,
+"lon": -81.5152246,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44646, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.796254,
+"lon": -81.5231161,
+"osm": "Erie Street South, Fourth Street Historic District, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.795107,
+"lon": -81.5225489,
+"osm": "Erie Street South, West Massillon, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+},
+{
+"cls": "highway",
+"lat": 40.7929438,
+"lon": -81.5214705,
+"osm": "Erie Street South, Columbia, Massillon, Stark County, Ohio, 44647, United States",
+"type": "secondary"
+}
+],
+"q|4002 Montana Sapphire Drive, Billings, MT 59106": [
+{
+"cls": "amenity",
+"lat": 45.7516865,
+"lon": -108.6183775,
+"osm": "Black Hills Federal Credit Union, 4002, Montana Sapphire Drive, South Shiloh, Billings, Yellowstone County, Montana, 59106, United States",
+"type": "bank"
+}
+],
+"q|408 Elmira Rd., Ithaca, NY": [
+{
+"cls": "building",
+"lat": 42.419677,
+"lon": -76.5205568,
+"osm": "408, Elmira Road, Ward 1, City of Ithaca, Tompkins County, New York, 14850, United States",
+"type": "yes"
+},
+{
+"cls": "amenity",
+"lat": 42.4192487,
+"lon": -76.521054,
+"osm": "Visions Federal Credit Union, 408, Elmira Road, Ward 1, Town of Ithaca, Tompkins County, New York, 14850, United States",
+"type": "bank"
+},
+{
+"cls": "amenity",
+"lat": 42.4196236,
+"lon": -76.5206351,
+"osm": "Dunkin', 408, Elmira Road, Ward 1, City of Ithaca, Tompkins County, New York, 14850, United States",
+"type": "fast_food"
+},
+{
+"cls": "shop",
+"lat": 42.4197075,
+"lon": -76.520512,
+"osm": "Metro Mattress, 408, Elmira Road, Ward 1, City of Ithaca, Tompkins County, New York, 14850, United States",
+"type": "bed"
+}
+],
+"q|4245 N. 5th St. Hwy., Temple, PA": [
+{
+"cls": "amenity",
+"lat": 40.398142,
+"lon": -75.9266393,
+"osm": "Visions Federal Credit Union, 4245, North 5th Street Highway, Tuckerton, Temple, Muhlenberg Township, Berks County, Pennsylvania, 19560, United States",
+"type": "bank"
+}
+],
+"q|4300 S. College Ave, Fort Collins, CO 80525": [
+{
+"cls": "building",
+"lat": 40.5282659,
+"lon": -105.0764789,
+"osm": "4300, South College Avenue, Fairway Estates, Fort Collins, Larimer County, Colorado, 80525, United States",
+"type": "yes"
+},
+{
+"cls": "place",
+"lat": 40.5281571,
+"lon": -105.0764048,
+"osm": "4300, South College Avenue, Fairway Estates, Fort Collins, Larimer County, Colorado, 80525, United States",
+"type": "house"
+},
+{
+"cls": "shop",
+"lat": 40.5282205,
+"lon": -105.07644,
+"osm": "Daiso Japan, 4300, South College Avenue, Fairway Estates, Fort Collins, Larimer County, Colorado, 80525, United States",
+"type": "variety_store"
+}
+],
+"q|44 E. Industrial Blvd., Pueblo West, CO 81007": [
+{
+"cls": "place",
+"lat": 38.339199,
+"lon": -104.7397066,
+"osm": "44, East Industrial Boulevard, Pueblo West, Pueblo County, Colorado, 81007, United States",
+"type": "house"
+}
+],
+"q|445 Fortenberry Rd, Merritt Island, FL 32952": [
+{
+"cls": "place",
+"lat": 28.3537366,
+"lon": -80.6911703,
+"osm": "445, Fortenberry Road, Merritt Island, Brevard County, Florida, 32952, United States",
+"type": "house"
+}
+],
+"q|4480 Forrest Hill Rd., Colorado Springs, CO": [],
+"q|4480 Forrest Hill Rd., Colorado Springs, CO 80907": [],
+"q|4480 Forrest Hill Road, Colorado Springs, CO": [],
+"q|4480 Forrest Hill Road, Colorado Springs, CO 80907": [],
+"q|4521 Weitzel Street, Timnath, CO 80547": [
+{
+"cls": "place",
+"lat": 40.5252274,
+"lon": -104.9890071,
+"osm": "4521, Weitzel Street, Timnath, Larimer County, Colorado, 80547, United States",
+"type": "house"
+}
+],
+"q|4545 Galley Rd., Colorado Springs, CO 80915": [
+{
+"cls": "amenity",
+"lat": 38.8466117,
+"lon": -104.7442878,
+"osm": "ENT Credit Union, 4545, Galley Road, Colorado Springs, El Paso County, Colorado, 80915, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 38.847184,
+"lon": -104.7429416,
+"osm": "4545, Galley Road, Colorado Springs, El Paso County, Colorado, 80915, United States",
+"type": "house"
+}
+],
+"q|4585 N. Nevada Ave., Colorado Springs, CO 80918": [
+{
+"cls": "amenity",
+"lat": 38.8986886,
+"lon": -104.8173798,
+"osm": "Ent Credit Union, 4585, North Nevada Avenue, Colorado Springs, El Paso County, Colorado, 80918, United States",
+"type": "bank"
+}
+],
+"q|4720 Flintridge Dr., Colorado Springs, CO 80918": [
+{
+"cls": "amenity",
+"lat": 38.9007673,
+"lon": -104.76947,
+"osm": "Ent Credit Union, 4720, Flintridge Drive, Colorado Springs, El Paso County, Colorado, 80918, United States",
+"type": "bank"
+},
+{
+"cls": "amenity",
+"lat": 38.9005328,
+"lon": -104.769181,
+"osm": "4720, Flintridge Drive, Colorado Springs, El Paso County, Colorado, 80918, United States",
+"type": "atm"
+}
+],
+"q|4899 SW 8th St, Miami, FL 33134": [
+{
+"cls": "place",
+"lat": 25.764097,
+"lon": -80.275481,
+"osm": "4899, Southwest 8th Street, Coral Gables, Miami-Dade County, Florida, 33134, United States",
+"type": "house"
+},
+{
+"cls": "highway",
+"lat": 25.7637925,
+"lon": -80.2816909,
+"osm": "Southwest 8th Street, Coral Gables, Miami-Dade County, Florida, 33134, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 25.7644187,
+"lon": -80.2637677,
+"osm": "Southwest 8th Street, Miami, Miami-Dade County, Florida, 33134, United States",
+"type": "primary"
+}
+],
+"q|490 Otis St., Colorado Springs, CO 80914": [
+{
+"cls": "amenity",
+"lat": 38.8294846,
+"lon": -104.7059991,
+"osm": "Building 1345 - Ent FCU, 490, Otis Street, Colorado Springs, El Paso County, Colorado, 80914, United States",
+"type": "bank"
+}
+],
+"q|495 Upper Court St., Binghamton, NY": [],
+"q|495 Upper Court Street, Binghamton, NY": [],
+"q|5 Clubhouse Dr., Washington, NJ": [
+{
+"cls": "highway",
+"lat": 40.7390405,
+"lon": -74.9748222,
+"osm": "Clubhouse Drive, Washington Township, Warren County, New Jersey, 07882, United States",
+"type": "residential"
+}
+],
+"q|5 Clubhouse Drive, Washington, NJ": [
+{
+"cls": "highway",
+"lat": 40.7390405,
+"lon": -74.9748222,
+"osm": "Clubhouse Drive, Washington Township, Warren County, New Jersey, 07882, United States",
+"type": "residential"
+}
+],
+"q|5 Washington Ave., Dumont, NJ": [
+{
+"cls": "place",
+"lat": 40.936632,
+"lon": -73.99465,
+"osm": "5, Washington Avenue, Dumont, Bergen County, New Jersey, 07628, United States",
+"type": "house"
+}
+],
+"q|5001 NY-23, Oneonta, NY": [
+{
+"cls": "building",
+"lat": 42.4492398,
+"lon": -75.0465688,
+"osm": "5001, State Highway 23, Town of Oneonta, Otsego County, New York, 13820, United States",
+"type": "yes"
+},
+{
+"cls": "place",
+"lat": 42.4491756,
+"lon": -75.0467227,
+"osm": "5001, State Highway 23, Town of Oneonta, Otsego County, New York, 13820, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 42.449982,
+"lon": -75.051455,
+"osm": "5001, James F. Lettis Highway, City of Oneonta, Otsego County, New York, 13820, United States",
+"type": "house"
+}
+],
+"q|513 East 4th St., Watkins Glen, NY": [],
+"q|513 East 4th Street, Watkins Glen, NY": [],
+"q|5250 Babcock St NE, Palm Bay, FL 32905": [
+{
+"cls": "place",
+"lat": 28.0179482,
+"lon": -80.6219536,
+"osm": "5250, Babcock Street Northeast, Country Club Vista, Palm Bay, Brevard County, Florida, 32905, United States",
+"type": "house"
+}
+],
+"q|5353 Sheridan St, Hollywood, FL 33021": [
+{
+"cls": "place",
+"lat": 26.0327461,
+"lon": -80.1978396,
+"osm": "5353, Sheridan Street, Playland Estates, Hollywood, Broward County, Florida, 33021, United States",
+"type": "house"
+}
+],
+"q|5470 Stadium Parkway, Melbourne, FL": [],
+"q|5470 Stadium Parkway, Melbourne, FL 32940": [],
+"q|5470 Stadium Pkwy, Melbourne, FL": [],
+"q|5470 Stadium Pkwy, Melbourne, FL 32940": [],
+"q|5620 N. Tower Rd., Denver, CO 80249": [
+{
+"cls": "place",
+"lat": 39.7988126,
+"lon": -104.7720098,
+"osm": "5620, North Tower Road, Denver, Colorado, 80249, United States",
+"type": "house"
+}
+],
+"q|5785 SW 40th St, Miami, FL 33155": [
+{
+"cls": "amenity",
+"lat": 25.7341781,
+"lon": -80.2886828,
+"osm": "Space Coast Credit Union, 5785, Southwest 40th Street, Miami, Miami-Dade County, Florida, 33155, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 25.7338869,
+"lon": -80.2881464,
+"osm": "5785, Southwest 40th Street, South Miami, Miami-Dade County, Florida, 33155, United States",
+"type": "house"
+}
+],
+"q|5788 E. Circle Dr., Cicero, NY": [
+{
+"cls": "amenity",
+"lat": 43.1471237,
+"lon": -76.11897,
+"osm": "Visions Federal Credit Union, 5788, East Circle Drive, Town of Cicero, Onondaga County, New York, 13039, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 43.1470875,
+"lon": -76.1189604,
+"osm": "5788, East Circle Drive, Town of Cicero, Onondaga County, New York, 13039, United States",
+"type": "house"
+}
+],
+"q|5890 NW 158th Street, Miami Lakes, FL 33014": [
+{
+"cls": "place",
+"lat": 25.9166566,
+"lon": -80.2967031,
+"osm": "5890, Northwest 158th Street, Miami Lakes, Miami-Dade County, Florida, 33014, United States",
+"type": "house"
+},
+{
+"cls": "amenity",
+"lat": 25.9166357,
+"lon": -80.2966971,
+"osm": "Educational Federal Credit Union (EdFed), 5890, Northwest 158th Street, Miami Lakes, Miami-Dade County, Florida, 33014, United States",
+"type": "bank"
+}
+],
+"q|5944 Promenade Pkwy, Castle Rock, CO 80108": [
+{
+"cls": "amenity",
+"lat": 39.4203048,
+"lon": -104.875211,
+"osm": "Ent Credit Union, 5944, Promenade Parkway, Castle Rock, Douglas County, Colorado, 80108, United States",
+"type": "bank"
+}
+],
+"q|6030 Elon Lane, Vero Beach, FL": [],
+"q|6030 Elon Lane, Vero Beach, FL 32966": [],
+"q|6030 Elon Ln, Vero Beach, FL": [],
+"q|6030 Elon Ln, Vero Beach, FL 32966": [],
+"q|6060 Championship View, Colorado Springs, CO 80922": [
+{
+"cls": "place",
+"lat": 38.8926238,
+"lon": -104.7146665,
+"osm": "6060, Championship View, Colorado Springs, El Paso County, Colorado, 80922, United States",
+"type": "house"
+}
+],
+"q|6210 Timber Rail Point, Fountain, CO 80817": [
+{
+"cls": "amenity",
+"lat": 38.7204569,
+"lon": -104.7121532,
+"osm": "Wings Credit Union, 6210, Timber Rail Point, Fountain, El Paso County, Colorado, 80817, United States",
+"type": "bank"
+}
+],
+"q|6260 Powerline Rd, Fort Lauderdale, FL 33309": [
+{
+"cls": "amenity",
+"lat": 26.2047155,
+"lon": -80.1550242,
+"osm": "SunTrust, 6260, South Powerline Road, Fort Lauderdale, Broward County, Florida, 33309, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 26.2041132,
+"lon": -80.1559371,
+"osm": "6260, South Powerline Road, Fort Lauderdale, Broward County, Florida, 33309, United States",
+"type": "house"
+}
+],
+"q|6301 NW 36th St, Virginia Gardens, FL 33166": [
+{
+"cls": "building",
+"lat": 25.8077747,
+"lon": -80.2990728,
+"osm": "6301, Northwest 36th Street, Virginia Gardens, Miami-Dade County, Florida, 33166, United States",
+"type": "yes"
+},
+{
+"cls": "place",
+"lat": 25.8075811,
+"lon": -80.2987957,
+"osm": "6301, Northwest 36th Street, Virginia Gardens, Miami-Dade County, Florida, 33166, United States",
+"type": "house"
+}
+],
+"q|6401 Security Blvd, Baltimore, MD 21235": [
+{
+"cls": "office",
+"lat": 39.3096397,
+"lon": -76.7306641,
+"osm": "Social Security Administration - Headquarters - Robert M. Ball Building, 6401, Security Boulevard, Gwynn Oak, Baltimore, Baltimore County, Maryland, 21235, United States",
+"type": "government"
+},
+{
+"cls": "place",
+"lat": 39.3097677,
+"lon": -76.7306434,
+"osm": "6401, Security Boulevard, Gwynn Oak, Baltimore, Baltimore County, Maryland, 21235, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 39.311772,
+"lon": -76.7277387,
+"osm": "6401, Security Boulevard, Gwynn Oak, Woodlawn, Baltimore County, Maryland, 21207, United States",
+"type": "house"
+}
+],
+"q|653 Route 46 West, Fairfield, NJ": [],
+"q|653 Rte. 46 West, Fairfield, NJ": [],
+"q|654 Southway Avenue, Lewiston, ID 83501": [
+{
+"cls": "place",
+"lat": 46.4040399,
+"lon": -117.0244663,
+"osm": "654, Southway Avenue, Lewiston, Nez Perce County, Idaho, 83501, United States",
+"type": "house"
+}
+],
+"q|69 South Avenue, Marietta, GA 30060": [
+{
+"cls": "amenity",
+"lat": 33.9493975,
+"lon": -84.5370424,
+"osm": "Credit Union of Georgia, 69, South Avenue Southeast, Marietta, Cobb County, Georgia, 30060, United States",
+"type": "bank"
+}
+],
+"q|6920 E 128th Ave, Thornton, CO 80602": [
+{
+"cls": "building",
+"lat": 39.9282297,
+"lon": -104.9070741,
+"osm": "6920, East 128th Avenue, Thornton, Adams County, Colorado, 80602, United States",
+"type": "retail"
+},
+{
+"cls": "amenity",
+"lat": 39.9281969,
+"lon": -104.9073105,
+"osm": "Starbucks, 6920, East 128th Avenue, Thornton, Adams County, Colorado, 80602, United States",
+"type": "cafe"
+},
+{
+"cls": "amenity",
+"lat": 39.9281936,
+"lon": -104.9071281,
+"osm": "CityVet, 6920, East 128th Avenue, Thornton, Adams County, Colorado, 80602, United States",
+"type": "veterinary"
+},
+{
+"cls": "amenity",
+"lat": 39.9281944,
+"lon": -104.9070203,
+"osm": "Creekside Premier Dental, 6920, East 128th Avenue, Thornton, Adams County, Colorado, 80602, United States",
+"type": "dentist"
+},
+{
+"cls": "amenity",
+"lat": 39.9281921,
+"lon": -104.9068527,
+"osm": "Ent Credit Union, 6920, East 128th Avenue, Thornton, Adams County, Colorado, 80602, United States",
+"type": "bank"
+}
+],
+"q|7171 SW 117th Ave, Miami, FL 33183": [
+{
+"cls": "place",
+"lat": 25.7010869,
+"lon": -80.3808002,
+"osm": "7171, Southwest 117th Avenue, Miami, Miami-Dade County, Florida, 33183, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 25.701072,
+"lon": -80.3820516,
+"osm": "7171, Southwest 117th Avenue, Kendall, Miami-Dade County, Florida, 33183, United States",
+"type": "house"
+}
+],
+"q|7250 SW 157th Ave, Miami, FL 33193": [
+{
+"cls": "building",
+"lat": 25.6984718,
+"lon": -80.4469331,
+"osm": "7250, Southwest 157th Avenue, Miami, Miami-Dade County, Florida, 33193, United States",
+"type": "retail"
+}
+],
+"q|7290 W Atlantic Blvd, Margate, FL 33063": [
+{
+"cls": "place",
+"lat": 26.2355748,
+"lon": -80.2228995,
+"osm": "7290, West Atlantic Boulevard, Margate, Broward County, Florida, 33063, United States",
+"type": "house"
+},
+{
+"cls": "amenity",
+"lat": 26.2339013,
+"lon": -80.2237572,
+"osm": "Space Coast Credit Union, 7290, West Atlantic Boulevard, Margate, Broward County, Florida, 33063, United States",
+"type": "bank"
+}
+],
+"q|7339 Duryea Drive, Colorado Springs, CO 80923": [
+{
+"cls": "amenity",
+"lat": 38.9381819,
+"lon": -104.7286538,
+"osm": "Ent Credit Union, 7339, Duryea Drive, Colorado Springs, El Paso County, Colorado, 80923, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 38.9396435,
+"lon": -104.7290657,
+"osm": "7339, Duryea Drive, Colorado Springs, El Paso County, Colorado, 80923, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 38.9370525,
+"lon": -104.7290949,
+"osm": "7339, Duryea Drive, Wagon Trails, Colorado Springs, El Paso County, Colorado, 80918, United States",
+"type": "house"
+}
+],
+"q|7520 Bierstadt Heights, Peyton, CO": [],
+"q|7520 Bierstadt Heights, Peyton, CO 80831": [],
+"q|7751 W Oakland Park Blvd, Sunrise, FL": [
+{
+"cls": "highway",
+"lat": 26.1674012,
+"lon": -80.2618239,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33351, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1699708,
+"lon": -80.2876971,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33320, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1686808,
+"lon": -80.309505,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33233, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1681321,
+"lon": -80.3127415,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33233, United States",
+"type": "trunk"
+}
+],
+"q|7751 W Oakland Park Blvd, Sunrise, FL 33351": [
+{
+"cls": "highway",
+"lat": 26.167531,
+"lon": -80.2615684,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33351, United States",
+"type": "primary"
+}
+],
+"q|7751 W Oakland Park Boulevard, Sunrise, FL": [
+{
+"cls": "highway",
+"lat": 26.1674012,
+"lon": -80.2618239,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33351, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1699708,
+"lon": -80.2876971,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33320, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1686808,
+"lon": -80.309505,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33233, United States",
+"type": "primary"
+},
+{
+"cls": "highway",
+"lat": 26.1681321,
+"lon": -80.3127415,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33233, United States",
+"type": "trunk"
+}
+],
+"q|7751 W Oakland Park Boulevard, Sunrise, FL 33351": [
+{
+"cls": "highway",
+"lat": 26.167531,
+"lon": -80.2615684,
+"osm": "West Oakland Park Boulevard, Sunrise, Broward County, Florida, 33351, United States",
+"type": "primary"
+}
+],
+"q|78 Washington Ave., Westwood, NJ": [
+{
+"cls": "place",
+"lat": 40.9920523,
+"lon": -74.0355316,
+"osm": "78, Washington Avenue, Westwood, Bergen County, New Jersey, 07675, United States",
+"type": "house"
+}
+],
+"q|7800 SW 117th Avenue, Miami, FL 33183": [
+{
+"cls": "place",
+"lat": 25.6950341,
+"lon": -80.3827123,
+"osm": "7800, Southwest 117th Avenue, Miami, Miami-Dade County, Florida, 33183, United States",
+"type": "house"
+},
+{
+"cls": "place",
+"lat": 25.6952542,
+"lon": -80.3821148,
+"osm": "7800, Southwest 117th Avenue, Kendall, Miami-Dade County, Florida, 33183, United States",
+"type": "house"
+}
+],
+"q|8010 West 10th St, Greeley, CO": [
+{
+"cls": "highway",
+"lat": 40.4225372,
+"lon": -104.6916531,
+"osm": "West 10th Street, Greeley, Weld County, Colorado, 80641, United States",
+"type": "primary"
+}
+],
+"q|8010 West 10th St, Greeley, CO 80634": [
+{
+"cls": "highway",
+"lat": 40.4229093,
+"lon": -104.7168512,
+"osm": "West 10th Street, Greeley, Weld County, Colorado, 80641, United States",
+"type": "primary"
+}
+],
+"q|8010 West 10th Street, Greeley, CO": [
+{
+"cls": "highway",
+"lat": 40.4225372,
+"lon": -104.6916531,
+"osm": "West 10th Street, Greeley, Weld County, Colorado, 80641, United States",
+"type": "primary"
+}
+],
+"q|8010 West 10th Street, Greeley, CO 80634": [
+{
+"cls": "highway",
+"lat": 40.4229093,
+"lon": -104.7168512,
+"osm": "West 10th Street, Greeley, Weld County, Colorado, 80641, United States",
+"type": "primary"
+}
+],
+"q|8025 N Wickham Rd, Melbourne, FL": [
+{
+"cls": "highway",
+"lat": 28.1786019,
+"lon": -80.6721154,
+"osm": "North Wickham Road, Melbourne, Brevard County, Florida, 32934, United States",
+"type": "secondary"
+}
+],
+"q|8025 N Wickham Rd, Melbourne, FL 32940": [
+{
+"cls": "highway",
+"lat": 28.1998663,
+"lon": -80.6720599,
+"osm": "North Wickham Road, Melbourne, Brevard County, Florida, 32934, United States",
+"type": "secondary"
+}
+],
+"q|8025 N Wickham Road, Melbourne, FL": [
+{
+"cls": "highway",
+"lat": 28.1786019,
+"lon": -80.6721154,
+"osm": "North Wickham Road, Melbourne, Brevard County, Florida, 32934, United States",
+"type": "secondary"
+}
+],
+"q|8025 N Wickham Road, Melbourne, FL 32940": [
+{
+"cls": "highway",
+"lat": 28.1998663,
+"lon": -80.6720599,
+"osm": "North Wickham Road, Melbourne, Brevard County, Florida, 32934, United States",
+"type": "secondary"
+}
+],
+"q|8228 Mills Drive, Miami, FL 33183": [
+{
+"cls": "amenity",
+"lat": 25.6912568,
+"lon": -80.3868516,
+"osm": "Power Financial Credit Union, 8228, Mills Drive, The Palms at Town & Country, Miami, Miami-Dade County, Florida, 33183, United States",
+"type": "bank"
+},
+{
+"cls": "place",
+"lat": 25.6903936,
+"lon": -80.3828363,
+"osm": "8228, Mills Drive, The Palms at Town & Country, Kendall, Miami-Dade County, Florida, 33183, United States",
+"type": "house"
+}
+],
+"q|8500 W Crestline Ave, Littleton, CO 80123": [
+{
+"cls": "building",
+"lat": 39.6180611,
+"lon": -105.091836,
+"osm": "Ent Credit Union, 8500, West Crestline Avenue, Marston, Littleton, Colorado, 80123, United States",
+"type": "yes"
+},
+{
+"cls": "shop",
+"lat": 39.6171171,
+"lon": -105.093108,
+"osm": "PetSmart, 8500, West Crestline Avenue, Marston, Littleton, Colorado, 80123, United States",
+"type": "pet"
+},
+{
+"cls": "craft",
+"lat": 39.6167641,
+"lon": -105.0930628,
+"osm": "Lumber Liquidators, 8500, West Crestline Avenue, Marston, Littleton, Colorado, 80123, United States",
+"type": "floorer"
+},
+{
+"cls": "shop",
+"lat": 39.6167048,
+"lon": -105.093032,
+"osm": "Merle Norman, 8500, West Crestline Avenue, Marston, Littleton, Colorado, 80123, United States",
+"type": "cosmetics"
+},
+{
+"cls": "shop",
+"lat": 39.6175848,
+"lon": -105.0931013,
+"osm": "2nd and Charles, 8500, West Crestline Avenue, Marston, Littleton, Colorado, 80123, United States",
+"type": "variety_store"
+}
+],
+"q|8507 South Sam Houston Pkwy East, Houston, TX 77075": [
+{
+"cls": "building",
+"lat": 29.6012303,
+"lon": -95.2626885,
+"osm": "8507, South Sam Houston Parkway East, Houston, Harris County, Texas, 77075, United States",
+"type": "yes"
+},
+{
+"cls": "place",
+"lat": 29.60083,
+"lon": -95.263308,
+"osm": "8507, South Sam Houston Parkway East, Houston, Harris County, Texas, 77075, United States",
+"type": "house"
+}
+],
+"q|8545 S Quebec St., Highlands Ranch, CO 80130": [
+{
+"cls": "amenity",
+"lat": 39.5625918,
+"lon": -104.9055348,
+"osm": "Ent Credit Union, 8545, South Quebec Street, Acres Green, Highlands Ranch, Douglas County, Colorado, 80130, United States",
+"type": "bank"
+}
+],
+"q|8836 State Route 434, Apalachin, NY": [],
+"q|8836 State Rte. 434, Apalachin, NY": [],
+"q|8980 W State Rd 84, Davie, FL": [],
+"q|8980 W State Rd 84, Davie, FL 33324": [],
+"q|8980 W State Road 84, Davie, FL": [],
+"q|8980 W State Road 84, Davie, FL 33324": [],
+"q|920 Paradise Lodge Lane, Woodland Park, CO": [
+{
+"cls": "highway",
+"lat": 38.9827898,
+"lon": -105.0440797,
+"osm": "Paradise Lodge Lane, Woodland Park, Teller County, Colorado, 80863, United States",
+"type": "residential"
+}
+],
+"q|920 Paradise Lodge Lane, Woodland Park, CO 80863": [
+{
+"cls": "highway",
+"lat": 38.9827898,
+"lon": -105.0440797,
+"osm": "Paradise Lodge Lane, Woodland Park, Teller County, Colorado, 80863, United States",
+"type": "residential"
+}
+],
+"q|920 Paradise Lodge Ln., Woodland Park, CO": [
+{
+"cls": "highway",
+"lat": 38.9827898,
+"lon": -105.0440797,
+"osm": "Paradise Lodge Lane, Woodland Park, Teller County, Colorado, 80863, United States",
+"type": "residential"
+}
+],
+"q|920 Paradise Lodge Ln., Woodland Park, CO 80863": [
+{
+"cls": "highway",
+"lat": 38.9827898,
+"lon": -105.0440797,
+"osm": "Paradise Lodge Lane, Woodland Park, Teller County, Colorado, 80863, United States",
+"type": "residential"
+}
+],
+"q|9269 Sheridan Boulevard, Westminster, CO 80031": [
+{
+"cls": "amenity",
+"lat": 39.8657796,
+"lon": -105.0538741,
+"osm": "Wings Credit Union, 9269, Sheridan Boulevard, Westminster, Jefferson County, Colorado, 80031, United States",
+"type": "bank"
+}
+],
+"q|95 Buckwalter Place Blvd., Bluffton, SC 29910": [
+{
+"cls": "amenity",
+"lat": 32.2708288,
+"lon": -80.9158276,
+"osm": "CPM Federal Credit Union, 95, Buckwalter Place Boulevard, Buckwalter Place, Bluffton, Beaufort County, South Carolina, 29910, United States",
+"type": "bank"
+}
+],
+"q|9735 NW 41st St, Doral, FL 33178": [
+{
+"cls": "place",
+"lat": 25.8130179,
+"lon": -80.3545075,
+"osm": "9735, Northwest 41st Street, Doral, Miami-Dade County, Florida, 33178, United States",
+"type": "house"
+}
+]
+}

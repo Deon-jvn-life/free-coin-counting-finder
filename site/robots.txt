@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://free-coin-counting-finder.vercel.app/sitemap.xml

@@ -1,0 +1,2904 @@
+[
+ {
+  "id": "space-coast-cu",
+  "name": "Space Coast Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "FL"
+  ],
+  "machine": "Coin sorter (the credit union's own word)",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch pages. Space Coast Credit Union is a credit union, so ask whether non-members can use it.",
+  "fee": "Not stated on the branch pages. The credit union points to its Consumer Fee Schedule on its Fees and disclosures page.",
+  "evidence": "The official branch finder lists \"Coin Sorter\" as a feature at these branches. The Palm Springs branch page adds \"Safe Deposit Boxes and Coin Machine not available on Saturdays\".",
+  "sources": [
+   {
+    "url": "https://www.sccu.com/locations",
+    "label": "Branch and ATM locations (filter: Coin Sorter)"
+   },
+   {
+    "url": "https://www.sccu.com/locations/palm-springs",
+    "label": "Palm Springs branch page"
+   },
+   {
+    "url": "https://www.sccu.com/fees-disclosures",
+    "label": "Fees and disclosures"
+   }
+  ],
+  "finder": "https://www.sccu.com/locations",
+  "branches": [
+   {
+    "name": "Miami Gardens North",
+    "street": "20395 NW 2nd Ave",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33169",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Palm Bay West",
+    "street": "152 Malabar Rd",
+    "city": "Palm Bay",
+    "state": "FL",
+    "zip": "32907",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Palm Bay NW",
+    "street": "139 Palm Bay Rd",
+    "city": "West Melbourne",
+    "state": "FL",
+    "zip": "32904",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Palm Coast West",
+    "street": "10 Leanni Way",
+    "city": "Palm Coast",
+    "state": "FL",
+    "zip": "32137",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "NW 36th Street",
+    "street": "6301 NW 36th St",
+    "city": "Virginia Gardens",
+    "state": "FL",
+    "zip": "33166",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Merritt Island",
+    "street": "445 Fortenberry Rd",
+    "city": "Merritt Island",
+    "state": "FL",
+    "zip": "32952",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Melbourne",
+    "street": "20 S Wickham Rd",
+    "city": "Melbourne",
+    "state": "FL",
+    "zip": "32904",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Margate",
+    "street": "7290 W Atlantic Blvd",
+    "city": "Margate",
+    "state": "FL",
+    "zip": "33063",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Latitude Landings",
+    "street": "2684 LPGA Blvd",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "zip": "32124",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Lago Mar",
+    "street": "7250 SW 157th Ave",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33193",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Kendall Breeze",
+    "street": "12200 SW 127th Ave",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33186",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Indian Harbour Beach",
+    "street": "2100 Hwy A1A",
+    "city": "Indian Harbour Beach",
+    "state": "FL",
+    "zip": "32937",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Hollywood",
+    "street": "5353 Sheridan St",
+    "city": "Hollywood",
+    "state": "FL",
+    "zip": "33021",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Hialeah Gardens",
+    "street": "12080 Hialeah Gardens Blvd",
+    "city": "Hialeah Gardens",
+    "state": "FL",
+    "zip": "33018",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Palm Springs",
+    "street": "1120 W 49th St",
+    "city": "Hialeah",
+    "state": "FL",
+    "zip": "33012",
+    "url": "https://www.sccu.com/locations",
+    "note": "The page says the coin machine is not available on Saturdays."
+   },
+   {
+    "name": "Pine Island",
+    "street": "8980 W State Rd 84",
+    "city": "Davie",
+    "state": "FL",
+    "zip": "33324",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Pines Hiatus",
+    "street": "10260 Pines Blvd",
+    "city": "Pembroke Pines",
+    "state": "FL",
+    "zip": "33026",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Port Malabar",
+    "street": "5250 Babcock St NE",
+    "city": "Palm Bay",
+    "state": "FL",
+    "zip": "32905",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Port Orange",
+    "street": "1788 Dunlawton Ave",
+    "city": "Port Orange",
+    "state": "FL",
+    "zip": "32127",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Skylake",
+    "street": "1672 NE Miami Gardens Dr",
+    "city": "North Miami Beach",
+    "state": "FL",
+    "zip": "33179",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "South Dixie",
+    "street": "13793 S Dixie Hwy",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33176",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Sunrise",
+    "street": "7751 W Oakland Park Blvd",
+    "city": "Sunrise",
+    "state": "FL",
+    "zip": "33351",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Sunset",
+    "street": "7171 SW 117th Ave",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33183",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Titusville",
+    "street": "1920 Cheney Hwy",
+    "city": "Titusville",
+    "state": "FL",
+    "zip": "32780",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Vero Beach",
+    "street": "6030 Elon Ln",
+    "city": "Vero Beach",
+    "state": "FL",
+    "zip": "32966",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Viera",
+    "street": "5470 Stadium Pkwy",
+    "city": "Melbourne",
+    "state": "FL",
+    "zip": "32940",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "West Coral Springs",
+    "street": "11505 W Sample Rd",
+    "city": "Coral Springs",
+    "state": "FL",
+    "zip": "33065",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "West Miramar",
+    "street": "15900 Miramar Pkwy",
+    "city": "Miramar",
+    "state": "FL",
+    "zip": "33027",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "West Pines",
+    "street": "15740 Pines Blvd",
+    "city": "Pembroke Pines",
+    "state": "FL",
+    "zip": "33027",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Fort Lauderdale",
+    "street": "1595 N Federal Hwy",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33304",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Enterprise Road",
+    "street": "2690 Enterprise Rd",
+    "city": "Orange City",
+    "state": "FL",
+    "zip": "32763",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "East Miramar",
+    "street": "2500 S University Dr",
+    "city": "Miramar",
+    "state": "FL",
+    "zip": "33025",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Doral",
+    "street": "9735 NW 41st St",
+    "city": "Doral",
+    "state": "FL",
+    "zip": "33178",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Deland South",
+    "street": "1587 S Woodland Blvd",
+    "city": "Deland",
+    "state": "FL",
+    "zip": "32720",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Daytona Beach",
+    "street": "200 Bill France Blvd",
+    "city": "Daytona Beach",
+    "state": "FL",
+    "zip": "32114",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Cypress Creek",
+    "street": "6260 Powerline Rd",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33309",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Cutler Bay",
+    "street": "19455 S Dixie Hwy",
+    "city": "Cutler Bay",
+    "state": "FL",
+    "zip": "33157",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Cocoa Beach",
+    "street": "1205 N Atlantic Ave",
+    "city": "Cocoa Beach",
+    "state": "FL",
+    "zip": "32931",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Camino Real",
+    "street": "1001 SW 2nd Ave",
+    "city": "Boca Raton",
+    "state": "FL",
+    "zip": "33432",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Calle Ocho",
+    "street": "4899 SW 8th St",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33134",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Boca Raton Mission Bay",
+    "street": "20437 State Road 7",
+    "city": "Boca Raton",
+    "state": "FL",
+    "zip": "33498",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Airport",
+    "street": "1495 Martin Luther King Blvd",
+    "city": "Melbourne",
+    "state": "FL",
+    "zip": "32901",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Baytree",
+    "street": "8025 N Wickham Rd",
+    "city": "Melbourne",
+    "state": "FL",
+    "zip": "32940",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   },
+   {
+    "name": "Bird Road",
+    "street": "5785 SW 40th St",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33155",
+    "url": "https://www.sccu.com/locations",
+    "note": ""
+   }
+  ],
+  "notes": "44 of the 83 locations on the official branch finder list a coin sorter. The official pages did not say who can use it or what it costs, so this site does not guess.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "edfed",
+  "name": "The Educational Federal Credit Union (EdFed)",
+  "kind": "Credit union",
+  "states": [
+   "FL"
+  ],
+  "machine": "Coinstar kiosk inside each branch",
+  "access": "anyone",
+  "cost": "free_members",
+  "who": "Members and non-members can use the kiosks, according to EdFed.",
+  "fee": "Free to EdFed members. The page does not state a fee for non-members.",
+  "evidence": "\"Coinstar kiosks are available at all of our branches. These self-service kiosks allow both members and non-members to redeem their loose coins for eGift Cards or cash vouchers. This service is free to EdFed members.\"",
+  "sources": [
+   {
+    "url": "https://www.edfed.org/resources/member-perks-program/",
+    "label": "Member Perks Program (Coin Counting Kiosks)"
+   },
+   {
+    "url": "https://www.edfed.org/locations/",
+    "label": "Locations and hours"
+   }
+  ],
+  "finder": "https://www.edfed.org/locations/",
+  "branches": [
+   {
+    "name": "Miami Gardens",
+    "street": "18975 NW 2nd Avenue",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33169",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Miami Lakes",
+    "street": "5890 NW 158th Street",
+    "city": "Miami Lakes",
+    "state": "FL",
+    "zip": "33014",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Downtown",
+    "street": "1498 NE 2nd Avenue",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33132",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "27th Avenue",
+    "street": "2310 SW 27th Avenue",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33145",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Kendall",
+    "street": "7800 SW 117th Avenue",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33183",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Palmetto Bay",
+    "street": "17500 S. Dixie Highway",
+    "city": "Palmetto Bay",
+    "state": "FL",
+    "zip": "33157",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Homestead",
+    "street": "16460 SW 304th Street",
+    "city": "Homestead",
+    "state": "FL",
+    "zip": "33033",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "Miramar Park Place",
+    "street": "11295 Miramar Pkwy",
+    "city": "Miramar",
+    "state": "FL",
+    "zip": "33025",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   },
+   {
+    "name": "MDC North Campus",
+    "street": "11380 NW 27th Ave, Building 3, Room 3101",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33167",
+    "url": "https://www.edfed.org/locations/",
+    "note": ""
+   }
+  ],
+  "notes": "Kiosks are Coinstar machines placed by the credit union. The page says \"all of our branches\", and the locations page lists these nine.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "gold-coast-fcu",
+  "name": "Gold Coast Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "FL"
+  ],
+  "machine": "Rolled coins at the lobby counter in three branches; a loose-coin machine in the Port St. Lucie lobby",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "The FAQ speaks of \"per member\". Use by non-members is not stated.",
+  "fee": "Not stated on the FAQ page.",
+  "rolled": "Yes, in small amounts: up to 15 rolls per member, lobby only (not the drive-thru), at West Palm Beach, Royal Palm Beach and Belle Glade. No pennies.",
+  "evidence": "\"Limited quantities of rolled coins (up to 15 rolls per member) are accepted in the lobby of our West Palm Beach, Royal Palm Beach and Belle Glade locations... Our Port St Lucie lobby has a machine to count & process loose coins. We no longer accept pennies at any of our locations.\"",
+  "sources": [
+   {
+    "url": "https://gcfcu.org/faqs/",
+    "label": "FAQs (Does Gold Coast accept rolled coins?)"
+   },
+   {
+    "url": "https://gcfcu.org/locations-hours/",
+    "label": "Locations and hours"
+   }
+  ],
+  "finder": "https://gcfcu.org/locations-hours/",
+  "branches": [
+   {
+    "name": "West Palm Beach (rolled coins)",
+    "street": "2226 South Congress Ave.",
+    "city": "West Palm Beach",
+    "state": "FL",
+    "zip": "33406",
+    "url": "https://gcfcu.org/locations-hours/",
+    "note": ""
+   },
+   {
+    "name": "Royal Palm Beach (rolled coins)",
+    "street": "10469 Southern Blvd.",
+    "city": "Royal Palm Beach",
+    "state": "FL",
+    "zip": "33411",
+    "url": "https://gcfcu.org/locations-hours/",
+    "note": ""
+   },
+   {
+    "name": "Belle Glade (rolled coins)",
+    "street": "145 N. Main St.",
+    "city": "Belle Glade",
+    "state": "FL",
+    "zip": "33430",
+    "url": "https://gcfcu.org/locations-hours/",
+    "note": ""
+   },
+   {
+    "name": "Port St. Lucie (loose-coin machine)",
+    "street": "10570 US Hwy 1, Suite 100",
+    "city": "Port St. Lucie",
+    "state": "FL",
+    "zip": "34952",
+    "url": "https://gcfcu.org/locations-hours/",
+    "note": ""
+   }
+  ],
+  "notes": "Included because it is a Palm Beach County credit union with a clear official statement. Only the Port St. Lucie branch has a machine.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "suncoast-cu",
+  "name": "Suncoast Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "FL"
+  ],
+  "machine": "Self-service coin machine (loose coins only)",
+  "access": "anyone",
+  "cost": "fee",
+  "who": "The fee schedule has a separate non-member rate, so non-members are expected to be able to use it.",
+  "fee": "5% of the coin total for loose coin. 10% of the coin total for non-member coin.",
+  "rolled": "Not accepted, according to the fee schedule.",
+  "evidence": "Deposit Fee Schedule, Coin Processing: \"Loose Coin 5% of coin total. Non-member Coin 10% of coin total. Rolled Coin not accepted\".",
+  "sources": [
+   {
+    "url": "https://edge.sitecorecloud.io/suncoastcre57dd-suncoast-suncoastprod-d848/media/Project/suncoast/Imported/Files/Fees/FeeSchedule-pdf.pdf",
+    "label": "Suncoast Deposit Fee Schedule (PDF)"
+   }
+  ],
+  "finder": "https://www.suncoastcreditunion.com/",
+  "notes": "Listed so you can compare. This one charges everyone. The fee schedule does not list which branches have a machine, so there are no map pins. The suncoastcreditunion.com site blocked our automated check, so use its branch finder in a normal browser.",
+  "checked": "2026-12-03",
+  "branches": []
+ },
+ {
+  "id": "cpm-fcu",
+  "name": "CPM Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "SC"
+  ],
+  "machine": "Coin machine",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the locations page. The same page marks some other services \"for CPM Members only\", but does not say that for the coin machine.",
+  "fee": "Not stated on the locations page.",
+  "evidence": "Each branch listing says \"Offers: ... Coin Machine ...\". Greer, Greenville (Butler Road) and Greenville (Augusta) are among them.",
+  "sources": [
+   {
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "label": "Locations and hours"
+   }
+  ],
+  "finder": "https://www.cpmfed.com/locations-and-hours/",
+  "branches": [
+   {
+    "name": "Beaufort",
+    "street": "3481 Trask Parkway",
+    "city": "Beaufort",
+    "state": "SC",
+    "zip": "29906",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Port Royal",
+    "street": "100 Midtown Drive",
+    "city": "Beaufort",
+    "state": "SC",
+    "zip": "29906",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Bluffton",
+    "street": "95 Buckwalter Place Blvd.",
+    "city": "Bluffton",
+    "state": "SC",
+    "zip": "29910",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "North Charleston at Park Circle",
+    "street": "1066 E. Montague Ave",
+    "city": "North Charleston",
+    "state": "SC",
+    "zip": "29405",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Summerville at Nexton",
+    "street": "165 Brighton Park Blvd.",
+    "city": "Summerville",
+    "state": "SC",
+    "zip": "29486",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Greenville - Butler Road",
+    "street": "1270 East Butler Rd.",
+    "city": "Greenville",
+    "state": "SC",
+    "zip": "29607",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Greenville at Augusta",
+    "street": "1111 Augusta Street",
+    "city": "Greenville",
+    "state": "SC",
+    "zip": "29605",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Greer",
+    "street": "1445 Hwy 101 South",
+    "city": "Greer",
+    "state": "SC",
+    "zip": "29651",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Simpsonville",
+    "street": "307 Harrison Bridge Rd.",
+    "city": "Simpsonville",
+    "state": "SC",
+    "zip": "29680",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Spartanburg",
+    "street": "240 East Blackstock Rd.",
+    "city": "Spartanburg",
+    "state": "SC",
+    "zip": "29301",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   },
+   {
+    "name": "Orangeburg",
+    "street": "1174 Boulevard St. NE",
+    "city": "Orangeburg",
+    "state": "SC",
+    "zip": "29115",
+    "url": "https://www.cpmfed.com/locations-and-hours/",
+    "note": ""
+   }
+  ],
+  "notes": "Covers the Greer and Greenville area. Call first to ask who can use the machine and what it costs.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "greenville-fcu",
+  "name": "Greenville Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "SC"
+  ],
+  "machine": "Coin counter machines",
+  "access": "members",
+  "cost": "free",
+  "who": "Listed as a membership perk. You can join if you live, work, worship or attend school in Greenville County, or are a direct relative of a member.",
+  "fee": "\"Free Coin Counter Machines\" is listed under member perks.",
+  "evidence": "Member perks list: \"Free Coin Counter Machines\". An April 2026 press release says the planned Berea branch \"will feature... a coin counting machine\".",
+  "sources": [
+   {
+    "url": "https://greenvillefcu.com/about/why-join-a-credit-union/",
+    "label": "Why join (member perks)"
+   },
+   {
+    "url": "https://greenvillefcu.com/about/locations-and-hours/",
+    "label": "Locations and hours"
+   },
+   {
+    "url": "https://greenvillefcu.com/news-resources/press-releases/local-credit-union-announces-berea-expansion-creates-economic-opportunity/",
+    "label": "Berea branch press release (1 April 2026)"
+   }
+  ],
+  "finder": "https://greenvillefcu.com/about/locations-and-hours/",
+  "notes": "The current official pages do not say which branches have a machine, so there are no map pins. Branches listed on its locations page: 1501 Wade Hampton Blvd, Greenville; 107 W Church St, Greer; 142 Tanner Rd, Greenville; 3375 Pelham Rd, Greenville. Call first.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "palmetto-citizens",
+  "name": "Palmetto Citizens Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "SC"
+  ],
+  "machine": "Self-service coin counting machine at each stand-alone office",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Free to members with personal accounts and to business account holders. Non-members can use it for a fee.",
+  "fee": "Non-members pay a 5% service fee.",
+  "evidence": "\"Self-service coin counting machines are available at each of our stand alone offices. This service is free to members with personal accounts and business account holders and non-members will be charged a 5% service fee.\"",
+  "sources": [
+   {
+    "url": "https://www.palmettocitizens.org/business/other",
+    "label": "Other business services (Coin Counters)"
+   },
+   {
+    "url": "https://www.palmettocitizens.org/locations",
+    "label": "Locations"
+   }
+  ],
+  "finder": "https://www.palmettocitizens.org/locations",
+  "notes": "Its offices are in the Columbia, SC area (and one in Waynesboro, GA). The page does not say which offices are \"stand alone\", so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "wings-ent",
+  "name": "Wings Credit Union (previously Ent Credit Union)",
+  "kind": "Credit union",
+  "states": [
+   "CO"
+  ],
+  "machine": "Coin counter",
+  "access": "anyone",
+  "cost": "free",
+  "who": "Open to members and non-members, according to several of its branch pages.",
+  "fee": "Free. Several branch pages say there is no charge and that you do not need an account.",
+  "evidence": "Westside Service Center FAQ: \"Do you charge for the coin counter? No. The coin counter is free. It is available to members and non-members.\" Timnath page: \"you don't have to be a member to use the coin counter or ATM.\"",
+  "sources": [
+   {
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/westside-service-center/",
+    "label": "Westside Service Center (Colorado Springs)"
+   },
+   {
+    "url": "https://www.ent.com/our-locations/northern-region/timnath-service-center/",
+    "label": "Timnath Service Center"
+   },
+   {
+    "url": "https://www.ent.com/our-locations/",
+    "label": "All locations"
+   }
+  ],
+  "finder": "https://www.ent.com/our-locations/",
+  "branches": [
+   {
+    "name": "Brighton",
+    "street": "2018 Prairie Center Parkway",
+    "city": "Brighton",
+    "state": "CO",
+    "zip": "80601",
+    "url": "https://www.ent.com/our-locations/denver-region/brighton-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Cottonwood",
+    "street": "18700 Cottonwood Drive",
+    "city": "Parker",
+    "state": "CO",
+    "zip": "80138",
+    "url": "https://www.ent.com/our-locations/denver-region/cottonwood-service-center/",
+    "note": ""
+   },
+   {
+    "name": "East Baseline",
+    "street": "1055 State Hwy 7",
+    "city": "Broomfield",
+    "state": "CO",
+    "zip": "80023",
+    "url": "https://www.ent.com/our-locations/denver-region/east-baseline-service-center/",
+    "note": "This branch page lists a coin counter. It does not say \"free\"; other branch pages do."
+   },
+   {
+    "name": "Grant Street",
+    "street": "13670 Grant St.",
+    "city": "Thornton",
+    "state": "CO",
+    "zip": "80023",
+    "url": "https://www.ent.com/our-locations/denver-region/grant-street-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Ken Caryl",
+    "street": "12644 W. Indore Place",
+    "city": "Littleton",
+    "state": "CO",
+    "zip": "80127",
+    "url": "https://www.ent.com/our-locations/denver-region/ken-caryl-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Lucent",
+    "street": "1499 Park Central Drive",
+    "city": "Highlands Ranch",
+    "state": "CO",
+    "zip": "80129",
+    "url": "https://www.ent.com/our-locations/denver-region/lucent-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Promenade",
+    "street": "5944 Promenade Pkwy",
+    "city": "Castle Rock",
+    "state": "CO",
+    "zip": "80108",
+    "url": "https://www.ent.com/our-locations/denver-region/promenade-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Quebec Highlands",
+    "street": "8545 S Quebec St.",
+    "city": "Highlands Ranch",
+    "state": "CO",
+    "zip": "80130",
+    "url": "https://www.ent.com/our-locations/denver-region/quebec-highlands-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Reunion",
+    "street": "10430 Chambers Rd. Unit 1000",
+    "city": "Commerce City",
+    "state": "CO",
+    "zip": "80022",
+    "url": "https://www.ent.com/our-locations/denver-region/reunion-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Riverdale",
+    "street": "6920 E 128th Ave",
+    "city": "Thornton",
+    "state": "CO",
+    "zip": "80602",
+    "url": "https://www.ent.com/our-locations/denver-region/riverdale-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Seven Hills",
+    "street": "18701 Hampden Ave.",
+    "city": "Aurora",
+    "state": "CO",
+    "zip": "80013",
+    "url": "https://www.ent.com/our-locations/denver-region/seven-hills-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Smoky Hill",
+    "street": "23350 E. Smoky Hill Road",
+    "city": "Aurora",
+    "state": "CO",
+    "zip": "80016",
+    "url": "https://www.ent.com/our-locations/denver-region/smoky-hill-service-center/",
+    "note": ""
+   },
+   {
+    "name": "South Wadsworth",
+    "street": "8500 W Crestline Ave",
+    "city": "Littleton",
+    "state": "CO",
+    "zip": "80123",
+    "url": "https://www.ent.com/our-locations/denver-region/south-wadsworth-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Tower Road",
+    "street": "5620 N. Tower Rd.",
+    "city": "Denver",
+    "state": "CO",
+    "zip": "80249",
+    "url": "https://www.ent.com/our-locations/denver-region/tower-road-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Twenty Mile",
+    "street": "11280 S. Twenty Mile Rd. Suite 103",
+    "city": "Parker",
+    "state": "CO",
+    "zip": "80134",
+    "url": "https://www.ent.com/our-locations/denver-region/twenty-mile-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Westminster",
+    "street": "9269 Sheridan Boulevard",
+    "city": "Westminster",
+    "state": "CO",
+    "zip": "80031",
+    "url": "https://www.ent.com/our-locations/denver-region/westminster-service-center/",
+    "note": "This branch page lists a coin counter. It does not say \"free\"; other branch pages do."
+   },
+   {
+    "name": "Wilcox",
+    "street": "190 S. Wilcox St. Suite G",
+    "city": "Castle Rock",
+    "state": "CO",
+    "zip": "80104",
+    "url": "https://www.ent.com/our-locations/denver-region/wilcox-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Eisenhower",
+    "street": "1727 Topaz Dr.",
+    "city": "Loveland",
+    "state": "CO",
+    "zip": "80537",
+    "url": "https://www.ent.com/our-locations/northern-region/eisenhower-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Firestone",
+    "street": "11211 E. I-25 Frontage Rd.",
+    "city": "Firestone",
+    "state": "CO",
+    "zip": "80504",
+    "url": "https://www.ent.com/our-locations/northern-region/firestone-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Longmont",
+    "street": "1700 Hover Street",
+    "city": "Longmont",
+    "state": "CO",
+    "zip": "80501",
+    "url": "https://www.ent.com/our-locations/northern-region/longmont-service-center/",
+    "note": "This branch page lists a coin counter. It does not say \"free\"; other branch pages do."
+   },
+   {
+    "name": "North College",
+    "street": "243 N. College Avenue",
+    "city": "Fort Collins",
+    "state": "CO",
+    "zip": "80524",
+    "url": "https://www.ent.com/our-locations/northern-region/north-college-service-center/",
+    "note": ""
+   },
+   {
+    "name": "North Loveland",
+    "street": "103 E. 71st St.",
+    "city": "Loveland",
+    "state": "CO",
+    "zip": "80538",
+    "url": "https://www.ent.com/our-locations/northern-region/north-loveland-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Shields",
+    "street": "1107 W. Drake Rd. Ste. E1",
+    "city": "Fort Collins",
+    "state": "CO",
+    "zip": "80526",
+    "url": "https://www.ent.com/our-locations/northern-region/shields-service-center/",
+    "note": ""
+   },
+   {
+    "name": "South College",
+    "street": "4300 S. College Ave Suite 101",
+    "city": "Fort Collins",
+    "state": "CO",
+    "zip": "80525",
+    "url": "https://www.ent.com/our-locations/northern-region/south-college-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Timnath",
+    "street": "4521 Weitzel Street",
+    "city": "Timnath",
+    "state": "CO",
+    "zip": "80547",
+    "url": "https://www.ent.com/our-locations/northern-region/timnath-service-center/",
+    "note": ""
+   },
+   {
+    "name": "West Greeley",
+    "street": "8010 West 10th St",
+    "city": "Greeley",
+    "state": "CO",
+    "zip": "80634",
+    "url": "https://www.ent.com/our-locations/northern-region/west-greeley-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Windsor",
+    "street": "1281 Main Street",
+    "city": "Windsor",
+    "state": "CO",
+    "zip": "80550",
+    "url": "https://www.ent.com/our-locations/northern-region/windsor-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Bon",
+    "street": "2336 N. Wahsatch Ave.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80907",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/bon-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Constitution",
+    "street": "2477 Marksheffel Rd.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80951",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/constitution-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Duryea",
+    "street": "7339 Duryea Drive",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80923",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/duryea-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Falcon",
+    "street": "7520 Bierstadt Heights",
+    "city": "Peyton",
+    "state": "CO",
+    "zip": "80831",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/falcon-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Flintridge",
+    "street": "4720 Flintridge Dr.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80918",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/flintridge-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Fountain",
+    "street": "6210 Timber Rail Point",
+    "city": "Fountain",
+    "state": "CO",
+    "zip": "80817",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/fountain-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Galley",
+    "street": "4545 Galley Rd.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80915",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/galley-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Garden Of The Gods",
+    "street": "4480 Forrest Hill Rd.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80907",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/garden-of-the-gods-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Interquest",
+    "street": "1280 Interquest Parkway",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80921",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/interquest-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Jackson Creek",
+    "street": "16050 Old Forest Point",
+    "city": "Monument",
+    "state": "CO",
+    "zip": "80132",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/jackson-creek-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Jet Wing",
+    "street": "3125 Jet Wing Dr.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80916",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/jet-wing-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Mountain Bell",
+    "street": "123 S. Weber St.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80903",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/mountain-bell-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Peterson Garrison",
+    "street": "490 Otis St.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80914",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/peterson-garrison-service-center/",
+    "note": ""
+   },
+   {
+    "name": "South",
+    "street": "1510 E. Cheyenne Mountain Blvd.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80906",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/south-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Stetson Hills",
+    "street": "6060 Championship View",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80922",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/stetson-hills-service-center/",
+    "note": ""
+   },
+   {
+    "name": "University",
+    "street": "4585 N. Nevada Ave.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80918",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/university-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Westside",
+    "street": "3003 W. Colorado Ave.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "zip": "80904",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/westside-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Woodland Park",
+    "street": "920 Paradise Lodge Ln.",
+    "city": "Woodland Park",
+    "state": "CO",
+    "zip": "80863",
+    "url": "https://www.ent.com/our-locations/pikes-peak-region/woodland-park-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Alamosa",
+    "street": "3336 Clark Street",
+    "city": "Alamosa",
+    "state": "CO",
+    "zip": "81101",
+    "url": "https://www.ent.com/our-locations/southern-region/alamosa-service-center/",
+    "note": "This branch page lists a coin counter. It does not say \"free\"; other branch pages do."
+   },
+   {
+    "name": "Pueblo Main",
+    "street": "300 W. 5th St.",
+    "city": "Pueblo",
+    "state": "CO",
+    "zip": "81003",
+    "url": "https://www.ent.com/our-locations/southern-region/pueblo-main-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Pueblo South",
+    "street": "2800 Prairie Ave.",
+    "city": "Pueblo",
+    "state": "CO",
+    "zip": "81005",
+    "url": "https://www.ent.com/our-locations/southern-region/pueblo-south-service-center/",
+    "note": ""
+   },
+   {
+    "name": "Pueblo West",
+    "street": "44 E. Industrial Blvd.",
+    "city": "Pueblo West",
+    "state": "CO",
+    "zip": "81007",
+    "url": "https://www.ent.com/our-locations/southern-region/pueblo-west-service-center/",
+    "note": ""
+   }
+  ],
+  "notes": "This is the answer to the Colorado Springs question. The credit union's website is still ent.com and says \"Wings Credit Union, previously Ent\". 49 branch pages mention a coin counter. Branches such as Murray Drive-Up, Uccs, Greeley and Highlands Ranch do not mention one, so they are left out.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "vocal-cu",
+  "name": "Vocal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MT"
+  ],
+  "machine": "On-site coin machine",
+  "access": "members",
+  "cost": "free",
+  "who": "Members, according to the FAQ (\"free for members\").",
+  "fee": "Free for members.",
+  "evidence": "FAQ: \"Does Vocal have an on-site coin machine? Yes, it's free for members.\"",
+  "sources": [
+   {
+    "url": "https://vocal.coop/faqs/",
+    "label": "Frequently asked questions"
+   }
+  ],
+  "finder": "https://vocal.coop/faqs/",
+  "branches": [
+   {
+    "name": "Helena (Prospect Ave.)",
+    "street": "2910 Prospect Ave.",
+    "city": "Helena",
+    "state": "MT",
+    "zip": "59601",
+    "url": "https://vocal.coop/faqs/",
+    "note": ""
+   }
+  ],
+  "notes": "This is the Helena answer. Check whether you can join.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "clearwater-cu",
+  "name": "Clearwater Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MT"
+  ],
+  "machine": "Coin counter machine",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch pages.",
+  "fee": "Not stated on the branch pages.",
+  "evidence": "Both branch pages list \"Coin Counter Machine\" under services available at the branch.",
+  "sources": [
+   {
+    "url": "https://clearwatercreditunion.org/brooks-street-branch-2/",
+    "label": "Brooks Street branch"
+   },
+   {
+    "url": "https://clearwatercreditunion.org/downtown-branch-2/",
+    "label": "Downtown branch"
+   }
+  ],
+  "finder": "https://clearwatercreditunion.org/",
+  "branches": [
+   {
+    "name": "Brooks St. branch",
+    "street": "2237 34th St.",
+    "city": "Missoula",
+    "state": "MT",
+    "zip": "59801",
+    "url": "https://clearwatercreditunion.org/brooks-street-branch-2/",
+    "note": ""
+   },
+   {
+    "name": "Downtown branch",
+    "street": "126 W. Spruce St.",
+    "city": "Missoula",
+    "state": "MT",
+    "zip": "59802",
+    "url": "https://clearwatercreditunion.org/downtown-branch-2/",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "bhfcu",
+  "name": "Black Hills Federal Credit Union (BHFCU)",
+  "kind": "Credit union",
+  "states": [
+   "MT"
+  ],
+  "machine": "Coin counter",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch page.",
+  "fee": "Not stated on the branch page.",
+  "evidence": "The Shiloh branch page lists \"Coin Counter\" among its features.",
+  "sources": [
+   {
+    "url": "https://www.bhfcu.com/locations/montana-branches/shiloh-billings-mt",
+    "label": "Shiloh branch, Billings"
+   }
+  ],
+  "finder": "https://www.bhfcu.com/locations/montana-branches/shiloh-billings-mt",
+  "branches": [
+   {
+    "name": "Shiloh",
+    "street": "4002 Montana Sapphire Drive",
+    "city": "Billings",
+    "state": "MT",
+    "zip": "59106",
+    "url": "https://www.bhfcu.com/locations/montana-branches/shiloh-billings-mt",
+    "note": ""
+   }
+  ],
+  "notes": "Only the Shiloh page was checked. Other BHFCU branches may have one too.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "cu-of-georgia",
+  "name": "Credit Union of Georgia",
+  "kind": "Credit union",
+  "states": [
+   "GA"
+  ],
+  "machine": "Coin machine",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Free for personal account members. Business account members and non-members can use it for a fee.",
+  "fee": "5% per dollar cashed for business account members and non-members.",
+  "evidence": "\"These machines are free to use for Credit Union of Georgia Personal Account Members and cost only 5% per dollar cashed for Business Account Members and Non-Members.\"",
+  "sources": [
+   {
+    "url": "https://cuofga.org/coin-machines/",
+    "label": "Coin machines"
+   },
+   {
+    "url": "https://cuofga.org/about/contact-us/",
+    "label": "Contact us (branch addresses)"
+   }
+  ],
+  "finder": "https://cuofga.org/coin-machines/",
+  "branches": [
+   {
+    "name": "Canton",
+    "street": "140 Riverstone Parkway",
+    "city": "Canton",
+    "state": "GA",
+    "zip": "30114",
+    "url": "https://cuofga.org/about/contact-us/",
+    "note": ""
+   },
+   {
+    "name": "Marietta",
+    "street": "69 South Avenue",
+    "city": "Marietta",
+    "state": "GA",
+    "zip": "30060",
+    "url": "https://cuofga.org/about/contact-us/",
+    "note": ""
+   },
+   {
+    "name": "Towne Lake",
+    "street": "3048 Eagle Drive",
+    "city": "Woodstock",
+    "state": "GA",
+    "zip": "30189",
+    "url": "https://cuofga.org/about/contact-us/",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "tvfcu",
+  "name": "Tennessee Valley Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "GA"
+  ],
+  "machine": "Coin machine",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch page.",
+  "fee": "Not stated on the branch page.",
+  "evidence": "The Ringgold branch page lists \"Coin machine\" under branch services.",
+  "sources": [
+   {
+    "url": "https://www.tvfcu.com/locations/ringgold/",
+    "label": "Ringgold branch"
+   }
+  ],
+  "finder": "https://www.tvfcu.com/locations/ringgold/",
+  "branches": [
+   {
+    "name": "Ringgold",
+    "street": "35 Poplar Springs Road",
+    "city": "Ringgold",
+    "state": "GA",
+    "zip": "30736",
+    "url": "https://www.tvfcu.com/locations/ringgold/",
+    "note": ""
+   }
+  ],
+  "notes": "Only the Ringgold page was checked. Other branches may have one too.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "ktvaecu",
+  "name": "KTVAECU (Knoxville TVA Employees Credit Union)",
+  "kind": "Credit union",
+  "states": [
+   "TN"
+  ],
+  "machine": "In-branch coin machine",
+  "access": "members",
+  "cost": "free",
+  "who": "Members (\"free for KTVAECU Members\").",
+  "fee": "Free for members.",
+  "evidence": "FAQ: \"all coins must be loose and clean to go through the coin machine. The in-branch coin machine is free for KTVAECU Members!\"",
+  "sources": [
+   {
+    "url": "https://www.tvacreditunion.com/locations-atms/",
+    "label": "Locations and ATMs (FAQ)"
+   }
+  ],
+  "finder": "https://www.tvacreditunion.com/locations-atms/",
+  "notes": "The page does not say which branches have the machine, so there are no map pins. Loose coins only.",
+  "rolled": "Not needed. The FAQ says coins must be loose and clean.",
+  "checked": "2026-12-03",
+  "branches": []
+ },
+ {
+  "id": "usfcu",
+  "name": "United Southeast Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "TN"
+  ],
+  "machine": "Coin machine at the corporate office",
+  "access": "members",
+  "cost": "free",
+  "who": "Members (\"nothing for members\").",
+  "fee": "Free for members. Non-member terms are not stated.",
+  "evidence": "\"What's the charge? Nothing for members, we run your coin for free... Just bring it in to our Corporate office 'as is'.\"",
+  "sources": [
+   {
+    "url": "https://www.usfcu.org/services/other-services/coin-machine",
+    "label": "Coin machine"
+   }
+  ],
+  "finder": "https://www.usfcu.org/services/other-services/coin-machine",
+  "branches": [
+   {
+    "name": "Corporate office",
+    "street": "1545 Bluff City Highway",
+    "city": "Bristol",
+    "state": "TN",
+    "zip": "37620",
+    "url": "https://www.usfcu.org/services/other-services/coin-machine",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "avadian-cu",
+  "name": "Avadian Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "AL"
+  ],
+  "machine": "Coin machine at 14 branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members and non-members.",
+  "fee": "Members: no charge on the first $200 each year, then 10% of the amount over $200. Non-members: 10% of all coins counted.",
+  "rolled": "Not accepted at branches with coin machines. Rolled coins are accepted from members at branches without one. Not accepted from non-members.",
+  "evidence": "FAQ: \"For members, there is no charge on the first $200 each year... For nonmembers, there is a 10% charge of all coins counted.\" Branches: Chelsea, Colonnade, Dothan (Main Street), Dothan (S.E. AL Medical Center), Gardendale, Geneva, Greystone, Helena, Homewood, Hoover, Hueytown, Mobile, Pelham, Trussville.",
+  "sources": [
+   {
+    "url": "https://www.avadiancu.com/About-Avadian/Membership/Member-Services/Services-FAQs",
+    "label": "Services FAQs (Coins)"
+   }
+  ],
+  "finder": "https://www.avadiancu.com/",
+  "notes": "The FAQ names the branches but not their street addresses, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": []
+ },
+ {
+  "id": "dccu",
+  "name": "DuPont Community Credit Union (DCCU)",
+  "kind": "Credit union",
+  "states": [
+   "VA"
+  ],
+  "machine": "Self-service coin counters at select Member Centers",
+  "access": "members",
+  "cost": "free",
+  "who": "Members only. \"This service is not available for non-members.\"",
+  "fee": "Free for members.",
+  "evidence": "\"This service is free for DCCU members and available at these locations: Downtown Staunton, Reservoir (Harrisonburg), Riverside (Waynesboro), South High (Harrisonburg), Stuarts Draft, Windward Pointe (Fishersville).\" \"All U.S. coin, except Eisenhower dollars. No foreign currency.\"",
+  "sources": [
+   {
+    "url": "https://www.mydccu.com/services/coin-counters",
+    "label": "Coin counters"
+   }
+  ],
+  "finder": "https://www.mydccu.com/services/coin-counters",
+  "notes": "The page names the Member Centers but not their street addresses, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "securityplus-fcu",
+  "name": "Securityplus Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MD"
+  ],
+  "machine": "Self-service machines at the Main Office and Woodlawn branch",
+  "access": "not_stated",
+  "cost": "free",
+  "who": "Not stated. The page does not say members only.",
+  "fee": "\"No charge for coin counting.\"",
+  "evidence": "\"Self-service machines are available at Main Office and Woodlawn branches. Service through the teller line is available at CMS, Owings Mills and Northwest Plaza branches... They are unavailable the first business day of each month.\" \"No charge for coin counting.\"",
+  "sources": [
+   {
+    "url": "https://www.securityplusfcu.org/support/accounts/coin-counting",
+    "label": "Coin counting"
+   },
+   {
+    "url": "https://www.securityplusfcu.org/support/get-started/branches-atms/baltimore-woodlawn-branch",
+    "label": "Woodlawn branch"
+   }
+  ],
+  "finder": "https://www.securityplusfcu.org/support/accounts/coin-counting",
+  "branches": [
+   {
+    "name": "Main Office",
+    "street": "6401 Security Blvd",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21235",
+    "url": "https://www.securityplusfcu.org/support/accounts/coin-counting",
+    "note": "Room 4-M-27-A inside the Main Office."
+   },
+   {
+    "name": "Woodlawn",
+    "street": "1514 Woodlawn Drive",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21207",
+    "url": "https://www.securityplusfcu.org/support/get-started/branches-atms/baltimore-woodlawn-branch",
+    "note": ""
+   }
+  ],
+  "notes": "The credit union website blocked our automated page check, so the facts here come from the page text read by a separate fetch. Re-check by hand.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "andrews-fcu",
+  "name": "Andrews Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MD",
+   "VA",
+   "DC",
+   "NJ"
+  ],
+  "machine": "Coin counting machines at nine branches",
+  "access": "members",
+  "cost": "not_stated",
+  "who": "The FAQ says \"Members can... cash in coins\". Non-member use is not stated.",
+  "fee": "Not stated.",
+  "evidence": "FAQ: \"Members can conveniently cash in coins using our coin counting machines at the following branches: Alexandria, VA; Suitland, MD; Joint Base Andrews; Waldorf, MD; Henson Ridge, DC; Upper Marlboro, MD; Burlington, NJ; Joint Base McGuire-Dix-Lakehurst; Mt. Laurel, NJ.\"",
+  "sources": [
+   {
+    "url": "https://www.andrewsfcu.org/locations",
+    "label": "Locations (FAQ)"
+   }
+  ],
+  "finder": "https://www.andrewsfcu.org/locations",
+  "notes": "The FAQ names the branches but not street addresses, so there are no map pins. Some are on military bases and may need base access.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "secu-nc",
+  "name": "State Employees' Credit Union (SECU)",
+  "kind": "Credit union",
+  "states": [
+   "NC"
+  ],
+  "machine": "Coinstar kiosk at most branches",
+  "access": "members",
+  "cost": "free",
+  "who": "Members only (\"Free service available to members only\").",
+  "fee": "Free to members.",
+  "evidence": "\"Coinstar kiosks allow members to deposit or exchange loose change for cash... Free service available to members only. Kiosks available at most SECU branch locations.\" \"Coinstar kiosks are not available at all branch locations.\"",
+  "sources": [
+   {
+    "url": "https://www.ncsecu.org/branch-services.html",
+    "label": "Branch services (Coin redemption)"
+   }
+  ],
+  "finder": "https://www.ncsecu.org/branch-services.html",
+  "notes": "SECU has about 275 branches in North Carolina. The page does not list which ones have a kiosk, so call first. No map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "visions-fcu",
+  "name": "Visions Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "NJ",
+   "NY",
+   "PA"
+  ],
+  "machine": "Coin redemption machine",
+  "access": "members",
+  "cost": "free",
+  "who": "Members only. \"Non-members would need to join the credit union.\"",
+  "fee": "Free to members.",
+  "rolled": "Yes. Rolled coin can be deposited at the teller line of any branch.",
+  "evidence": "\"Coin redemption is free to all Visions members... Coin counting, deposit services, and currency exchanges are available to Visions members only.\"",
+  "sources": [
+   {
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "label": "Coin counting machines (FAQ with locations)"
+   }
+  ],
+  "finder": "https://www.visionsfcu.org/services/coin-counting-machines",
+  "branches": [
+   {
+    "name": "Dumont",
+    "street": "5 Washington Ave.",
+    "city": "Dumont",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Englewood Cliffs",
+    "street": "120 Van Nostrand Ave.",
+    "city": "Englewood Cliffs",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Fairfield",
+    "street": "653 Rte. 46 West",
+    "city": "Fairfield",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Mahwah",
+    "street": "1 Lethbridge Plaza",
+    "city": "Mahwah",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Morris Plains",
+    "street": "140 Speedwell Ave.",
+    "city": "Morris Plains",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Ridgewood",
+    "street": "179 E. Ridgewood Ave.",
+    "city": "Ridgewood",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Washington Twp",
+    "street": "5 Clubhouse Dr., Suite 9",
+    "city": "Washington",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Westwood",
+    "street": "78 Washington Ave.",
+    "city": "Westwood",
+    "state": "NJ",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Apalachin",
+    "street": "8836 State Rte. 434",
+    "city": "Apalachin",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Binghamton East",
+    "street": "495 Upper Court St.",
+    "city": "Binghamton",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Binghamton North",
+    "street": "1235 Upper Front St.",
+    "city": "Binghamton",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Cicero",
+    "street": "5788 E. Circle Dr.",
+    "city": "Cicero",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Cortland",
+    "street": "141 Clinton Ave.",
+    "city": "Cortland",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Elmira (Langdon Plaza)",
+    "street": "303 N. Main St.",
+    "city": "Elmira",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Endicott (McKinley)",
+    "street": "24 McKinley Ave.",
+    "city": "Endicott",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Horseheads",
+    "street": "1631 County Rd. 64",
+    "city": "Horseheads",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Ithaca",
+    "street": "408 Elmira Rd.",
+    "city": "Ithaca",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Johnson City (JC Pavilion)",
+    "street": "100 Pavilion Rd.",
+    "city": "Johnson City",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Oneonta",
+    "street": "5001 NY-23, Ste 5",
+    "city": "Oneonta",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Owego",
+    "street": "26 Day Hollow Rd.",
+    "city": "Owego",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Vestal (Town Square)",
+    "street": "2531 Vestal Parkway East",
+    "city": "Vestal",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Watkins Glen",
+    "street": "513 East 4th St.",
+    "city": "Watkins Glen",
+    "state": "NY",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Allentown",
+    "street": "27 N. 7th Street, Suite 110",
+    "city": "Allentown",
+    "state": "PA",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Muhlenberg",
+    "street": "4245 N. 5th St. Hwy.",
+    "city": "Temple",
+    "state": "PA",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Sayre",
+    "street": "2121 Elmira St.",
+    "city": "Sayre",
+    "state": "PA",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   },
+   {
+    "name": "Wysox (Bradford Towne Centre)",
+    "street": "232 Ennis Lane",
+    "city": "Towanda",
+    "state": "PA",
+    "zip": "",
+    "url": "https://www.visionsfcu.org/services/coin-counting-machines",
+    "note": ""
+   }
+  ],
+  "notes": "The largest list in the Northeast. Good for South Jersey and the Philadelphia area only if you can become a member.",
+  "checked": "2026-12-03"
+ },
+ {
+  "id": "haddon-savings",
+  "name": "Haddon Savings Bank",
+  "kind": "Bank",
+  "states": [
+   "NJ"
+  ],
+  "machine": "Free coin counting service (the page does not say whether it is a machine)",
+  "access": "members",
+  "cost": "free",
+  "who": "Customers (\"Special Service for our Valued Customers\").",
+  "fee": "Free, every weekday 9:00 am to 4:00 pm.",
+  "evidence": "\"Special Service for our Valued Customers is FREE Coin Counting every week day from 9:00 am to 4:00 pm for your convenience.\"",
+  "sources": [
+   {
+    "url": "https://www.haddonsavingsbank.com/free-coin-counting/",
+    "label": "FREE Coin Counting"
+   },
+   {
+    "url": "https://www.haddonsavingsbank.com/locations/",
+    "label": "Locations"
+   }
+  ],
+  "finder": "https://www.haddonsavingsbank.com/locations/",
+  "notes": "It has two branches (Haddon Heights and Cherry Hill). The page does not say which branch does the counting, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "hyperion-bank",
+  "name": "Hyperion Bank",
+  "kind": "Bank",
+  "states": [
+   "PA"
+  ],
+  "machine": "Coin counting machine, Philadelphia location only",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Customers and non-customers.",
+  "fee": "Free for Hyperion Bank customers. 5% for non-customers.",
+  "evidence": "Fee schedule: \"Coin Counting Machine (Philadelphia Location Only): FREE for Hyperion Bank Customers, 5% for Non-customers\".",
+  "sources": [
+   {
+    "url": "https://www.hyperionbank.com/Fee-Schedule/",
+    "label": "Fee schedule"
+   },
+   {
+    "url": "https://www.hyperionbank.com/Contact-Us-Locations/",
+    "label": "Contact us and locations"
+   }
+  ],
+  "finder": "https://www.hyperionbank.com/Contact-Us-Locations/",
+  "branches": [
+   {
+    "name": "Philadelphia",
+    "street": "199 W. Girard Ave.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19123",
+    "url": "https://www.hyperionbank.com/Contact-Us-Locations/",
+    "note": ""
+   }
+  ],
+  "notes": "One of the few Philadelphia answers that lets non-customers use the machine, for a fee.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "american-heritage-cu",
+  "name": "American Heritage Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "PA"
+  ],
+  "machine": "\"Lucy Change\" coin counting machine at select branches",
+  "access": "members",
+  "cost": "free",
+  "who": "Members. Non-member use is not stated on the official page.",
+  "fee": "Free for all members.",
+  "evidence": "\"Lucy Change coin counting service is absolutely free for all our members.\" The Market Street branch page lists \"Coin Counter\".",
+  "sources": [
+   {
+    "url": "https://www.americanheritagecu.org/member-services/additional-services",
+    "label": "Additional services"
+   },
+   {
+    "url": "https://www.americanheritagecu.org/locations/market-street",
+    "label": "Market Street branch"
+   }
+  ],
+  "finder": "https://www.americanheritagecu.org/member-services/additional-services",
+  "branches": [
+   {
+    "name": "Market Street",
+    "street": "1760 Market St.",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19103",
+    "url": "https://www.americanheritagecu.org/locations/market-street",
+    "note": ""
+   }
+  ],
+  "notes": "Only the Market Street branch page was checked. Other branches may have a machine too, and its Locations page shows which.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "ulster-fcu",
+  "name": "Ulster Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "NY"
+  ],
+  "machine": "Coin machine at the Schwenk Drive office",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free to members. Non-members pay \"a small fee\" (the amount is not stated).",
+  "evidence": "\"Enjoy the coin machine at our Schwenk Drive office. This is a free service to our members. If you do not have an account, you can use the machine for a small fee.\"",
+  "sources": [
+   {
+    "url": "https://www.ulsfedcu.org/services-tools/account-services/additional-services.html",
+    "label": "Additional services"
+   },
+   {
+    "url": "https://www.ulsfedcu.org/about-us/locations-hours.html",
+    "label": "Locations and hours"
+   }
+  ],
+  "finder": "https://www.ulsfedcu.org/about-us/locations-hours.html",
+  "branches": [
+   {
+    "name": "Uptown Kingston (Schwenk Drive)",
+    "street": "127 Schwenk Drive",
+    "city": "Kingston",
+    "state": "NY",
+    "zip": "12401",
+    "url": "https://www.ulsfedcu.org/about-us/locations-hours.html",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "methuen-fcu",
+  "name": "Methuen Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MA"
+  ],
+  "machine": "Coin machine at its office",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. Non-members pay 8%.",
+  "evidence": "\"The coin machine is free for members. Non-members may use it for an 8% fee.\"",
+  "sources": [
+   {
+    "url": "https://methuencreditunion.com/products-and-services/coin-machine/",
+    "label": "Coin machine"
+   }
+  ],
+  "finder": "https://methuencreditunion.com/products-and-services/coin-machine/",
+  "branches": [
+   {
+    "name": "Office",
+    "street": "248 Broadway",
+    "city": "Methuen",
+    "state": "MA",
+    "zip": "01844",
+    "url": "https://methuencreditunion.com/products-and-services/coin-machine/",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "cport-cu",
+  "name": "cPort Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "ME"
+  ],
+  "machine": "Self-service coin machines",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. The page says non-members pay a 5% fee, donated to local charities and community groups.",
+  "evidence": "\"They're free for members... Otherwise, a 5% fee is deducted for non-member usage.\" The page also says it has machines in Portland, Scarborough and Augusta.",
+  "sources": [
+   {
+    "url": "https://www.cportcu.org/coins-to-cash/",
+    "label": "Coins to Cash"
+   }
+  ],
+  "finder": "https://www.cportcu.org/coins-to-cash/",
+  "notes": "The page still carries an old August 2023 free-for-non-members promotion, so it may not be fully up to date. No street addresses are given on that page, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "houston-fcu",
+  "name": "Houston Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "TX"
+  ],
+  "machine": "Coin counting machines at three offices",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Free for members. Shared-branch members and non-members can use it for a fee.",
+  "fee": "Free for members. 4% for members depositing into a business account. 5% for shared-branch members. 10% for non-members.",
+  "evidence": "\"The machines are FREE for all Houston Federal Credit Union members, but a fee of 4% will be deducted from members depositing into a business account. A fee of 5% will be deducted from shared branch members, and a fee of 10% for non-members.\"",
+  "sources": [
+   {
+    "url": "https://www.houstonfcu.org/additional-services/coin-counting-machines",
+    "label": "Coin counting machines"
+   },
+   {
+    "url": "https://www.houstonfcu.org/about/locations",
+    "label": "Locations"
+   }
+  ],
+  "finder": "https://www.houstonfcu.org/about/locations",
+  "branches": [
+   {
+    "name": "Sugar Land (Main Office)",
+    "street": "16320 Kensington Drive",
+    "city": "Sugar Land",
+    "state": "TX",
+    "zip": "77479",
+    "url": "https://www.houstonfcu.org/about/locations",
+    "note": ""
+   },
+   {
+    "name": "Southeast",
+    "street": "8507 South Sam Houston Pkwy East",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77075",
+    "url": "https://www.houstonfcu.org/southeast-office",
+    "note": ""
+   },
+   {
+    "name": "Northwest",
+    "street": "21550 S.H. 249",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77070",
+    "url": "https://www.houstonfcu.org/northwest-office",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "austin-fcu",
+  "name": "Austin Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "TX"
+  ],
+  "machine": "Coin counter, lobby only",
+  "access": "members",
+  "cost": "free",
+  "who": "Members. Loose coin goes through the lobby only, not the drive-thru.",
+  "fee": "Free if the money is deposited into an Austin FCU account. 1% service fee if less than half is deposited or if deposited to a shared branching account.",
+  "evidence": "\"We are happy to offer coin counting services for loose coins to Austin FCU members through our lobby ONLY... This service is provided for FREE if funds are deposited into an Austin FCU account (1% service fee applies if less than half deposited or if deposited to a shared branching account).\"",
+  "sources": [
+   {
+    "url": "https://austinfcu.com/services/coin-counting/",
+    "label": "Coin counting"
+   }
+  ],
+  "finder": "https://austinfcu.com/services/coin-counting/",
+  "branches": [
+   {
+    "name": "Austin FCU",
+    "street": "1900 Woodward St",
+    "city": "Austin",
+    "state": "TX",
+    "zip": "78741",
+    "url": "https://austinfcu.com/services/coin-counting/",
+    "note": "Address from the credit union's own website footer. The coin page names no branch."
+   }
+  ],
+  "notes": "The credit union lists one address on its website. The coin page asks that coins arrive dry in a wide-mouthed plastic container.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "friends-family-cu",
+  "name": "Friends and Family Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "OH"
+  ],
+  "machine": "Coin machine at the Erie Street South branch",
+  "access": "members",
+  "cost": "free",
+  "who": "Members (\"completely free for FFCU members\").",
+  "fee": "Free to members.",
+  "evidence": "\"Our Coin Machine service is completely free for FFCU members... Erie Street S. Branch, Massillon, OH 44646.\"",
+  "sources": [
+   {
+    "url": "https://www.friendsandfamilycu.com/coin-machine/",
+    "label": "Coin machine"
+   },
+   {
+    "url": "https://www.friendsandfamilycu.com/locations/",
+    "label": "Locations"
+   }
+  ],
+  "finder": "https://www.friendsandfamilycu.com/locations/",
+  "branches": [
+   {
+    "name": "Erie Street South (Main Branch)",
+    "street": "3920 Erie St. South",
+    "city": "Massillon",
+    "state": "OH",
+    "zip": "44646",
+    "url": "https://www.friendsandfamilycu.com/locations/",
+    "note": ""
+   }
+  ],
+  "notes": "The street address comes from its locations page, which lists \"3920 Erie St. South\" as the main branch. The coin page names the Erie Street South branch in Massillon.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "gecu",
+  "name": "General Electric Credit Union (GECU)",
+  "kind": "Credit union",
+  "states": [
+   "OH",
+   "KY"
+  ],
+  "machine": "Coin counting machines in many locations",
+  "access": "members",
+  "cost": "not_stated",
+  "who": "Deposit into your own GECU account. Non-member use is not stated.",
+  "fee": "Not stated.",
+  "evidence": "\"Take your spare change and deposit it directly into your GECU checking or savings account. You'll find these machines in many of our locations.\"",
+  "sources": [
+   {
+    "url": "https://www.gecreditunion.org/personal/bank/resources/branch-services",
+    "label": "Branch services"
+   }
+  ],
+  "finder": "https://www.gecreditunion.org/personal/bank/resources/branch-services",
+  "notes": "Cincinnati and Northern Kentucky. The page links to a list of locations with machines that this site has not copied. No map pins. The website blocked our automated check, so the text was read by a separate fetch.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "hoosier-hills-cu",
+  "name": "Hoosier Hills Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "IN"
+  ],
+  "machine": "Coin machine at all full-service locations",
+  "access": "members",
+  "cost": "free",
+  "who": "Members (\"free to members\").",
+  "fee": "Free to members.",
+  "evidence": "\"Our coin machine service is free to members and available at all our full service locations.\"",
+  "sources": [
+   {
+    "url": "https://www.hoosierhills.com/locations-and-atms",
+    "label": "Locations and ATMs"
+   }
+  ],
+  "finder": "https://www.hoosierhills.com/locations-and-atms",
+  "notes": "No map pins. Use its locations page to pick a full-service branch.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "united-fcu",
+  "name": "United Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "AR",
+   "IN",
+   "MI",
+   "NV",
+   "NC",
+   "OH"
+  ],
+  "machine": "Coinstar coin machines at 20+ branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. 8.5% service fee for non-members on exchanges over $1.00.",
+  "evidence": "\"Machines are not available at every branch location... if you're a Member of United, you're able to use our coin machines at no-cost... For non-members, a service fee of 8.5% will apply to coin exchanges totaling more than $1.00.\" Listed: Arkansas (Jenny Lind, Rogers Ave, S Thompson); Indiana (Edison Lakes, Ireland Road); Michigan (Benton Harbor, Berrien Springs, Buchanan, Coloma, Holland North, Niles North, Niles South, St. Joseph State Street, Stevensville); Nevada (Bible Way, Carson City North, Double R, Northwest, Sparks); North Carolina (Hendersonville); Ohio (Marion East).",
+  "sources": [
+   {
+    "url": "https://unitedfcu.com/contact-us/branch-hours",
+    "label": "Branch hours (Coin Machines)"
+   }
+  ],
+  "finder": "https://unitedfcu.com/contact-us/branch-hours",
+  "notes": "The page gives branch names but not street addresses, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "farmers-bank-ky",
+  "name": "Farmers Bank & Trust Company (Kentucky)",
+  "kind": "Bank",
+  "states": [
+   "KY"
+  ],
+  "machine": "Self-serve coin machine",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Customers, and non-customers for a fee.",
+  "fee": "Free for Farmers Bank customers. A 10% charge for people who are not yet customers.",
+  "evidence": "\"This is a free service to all Farmers Bank customers and there is only a 10% charge to those who haven't yet made the switch.\"",
+  "sources": [
+   {
+    "url": "https://www.farmers247.com/how-we-help/coin-counting",
+    "label": "Coin counting"
+   }
+  ],
+  "finder": "https://www.farmers247.com/how-we-help/coin-counting",
+  "branches": [
+   {
+    "name": "Main Office",
+    "street": "201 South Main Street",
+    "city": "Marion",
+    "state": "KY",
+    "zip": "42064",
+    "url": "https://www.farmers247.com/how-we-help/coin-counting",
+    "note": ""
+   },
+   {
+    "name": "Salem Office",
+    "street": "216 West Main Street",
+    "city": "Salem",
+    "state": "KY",
+    "zip": "42078",
+    "url": "https://www.farmers247.com/how-we-help/coin-counting",
+    "note": ""
+   },
+   {
+    "name": "Madisonville Office",
+    "street": "2215 North Main Street",
+    "city": "Madisonville",
+    "state": "KY",
+    "zip": "42431",
+    "url": "https://www.farmers247.com/how-we-help/coin-counting",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "honor-cu",
+  "name": "Honor Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MI"
+  ],
+  "machine": "Coin counter machines at 15 branches",
+  "access": "members",
+  "cost": "free",
+  "who": "Members (\"Honor members can use coin counter machines for FREE\").",
+  "fee": "Free for members. Non-member use is not stated.",
+  "evidence": "\"Honor members can use coin counter machines for FREE at the following branches: Allendale, Battle Creek Urbandale, Berrien Springs, Buchanan, Coldwater, Coloma, Dowagiac, Gwinn, Kalamazoo, Marquette, Negaunee, Niles, Portage, St. Joseph, Stevensville.\"",
+  "sources": [
+   {
+    "url": "https://www.honorcu.com/locations/",
+    "label": "Locations (Coin Counter Machines)"
+   }
+  ],
+  "finder": "https://www.honorcu.com/locations/",
+  "notes": "Branch names only, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "michigan-united-cu",
+  "name": "Michigan United Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "MI"
+  ],
+  "machine": "Self-service coin machines at four branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Members: up to $50 in coins each month free, then 4%. Business accounts: 4%. Non-members: 8%.",
+  "evidence": "Branches listed: Holly, Lake Orion, Warren, Waterford West. \"Members can deposit up to $50 in coins each month at no charge... Nonmembers: 8% of the coin deposit.\"",
+  "sources": [
+   {
+    "url": "https://michiganunitedcu.org/coinmachines/",
+    "label": "Coin machines"
+   }
+  ],
+  "finder": "https://michiganunitedcu.org/coinmachines/",
+  "notes": "Branch names only, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "siu-cu",
+  "name": "SIU Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "IL"
+  ],
+  "machine": "Coin counting machine at all branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. 8% service fee for non-members.",
+  "evidence": "April 2026 announcement: machines installed at all six branches. \"Members: ... entirely free of charge.\" \"Non-Members: ... a competitive 8% service fee.\" Locations: Carbondale (East and West), Marion, Energy, Harrisburg, Metropolis.",
+  "sources": [
+   {
+    "url": "https://siucu.org/2026/04/29/expanding-convenience-coin-counting-now-available-at-all-siu-credit-union-branches/",
+    "label": "Announcement, 29 April 2026"
+   }
+  ],
+  "finder": "https://siucu.org/",
+  "notes": "Southern Illinois. Branch names only, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "liberty-bank",
+  "name": "Liberty Bank (Illinois)",
+  "kind": "Bank",
+  "states": [
+   "IL"
+  ],
+  "machine": "Self-service coin machines at each branch",
+  "access": "members",
+  "cost": "free",
+  "who": "Liberty customers (\"available for Liberty customers\").",
+  "fee": "No fee for amounts up to and including $250. Above $250, a 1% service charge on the total.",
+  "evidence": "\"You'll find self-service coin machines available for Liberty customers at each branch - and there's no fee for amounts up to and including $250. (If the transaction is greater than $250 the total amount counted is subject to a 1% service charge.)\"",
+  "sources": [
+   {
+    "url": "https://www.libertybank.com/services/coin-counting/",
+    "label": "Coin counting"
+   }
+  ],
+  "finder": "https://www.libertybank.com/services/coin-counting/",
+  "notes": "The page carries an \"IL CRA Notice\" and a 773 (Chicago) phone number, but no branch addresses, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "bank-1st-ia",
+  "name": "Bank 1st (West Union and St. Lucas, Iowa)",
+  "kind": "Bank",
+  "states": [
+   "IA"
+  ],
+  "machine": "Self-serve coin machine at the Main Bank and St. Lucas branch",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Customers, and non-customers for a fee.",
+  "fee": "Non-customers are charged a fee. The amount is not stated.",
+  "evidence": "\"Stop by our Main Bank or St. Lucas branch and turn your change to cash... Non-customers will be assessed a fee.\"",
+  "sources": [
+   {
+    "url": "https://www.bank1stia.com/personal/other-services/self-serve-coin-machine",
+    "label": "Self-serve coin machine"
+   }
+  ],
+  "finder": "https://www.bank1stia.com/personal/other-services/self-serve-coin-machine",
+  "notes": "No street addresses on that page, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "metro-plus-cu",
+  "name": "Metro Plus Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "AZ"
+  ],
+  "machine": "Coin counter",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a \"small processing fee\".",
+  "fee": "Free for members. The fee for non-members is not stated.",
+  "evidence": "\"Metro Plus members can use the coin counter at no charge... Non-members are also welcome to use the coin counter for a small processing fee. Coin counter service is not available at our Phoenix Branch.\"",
+  "sources": [
+   {
+    "url": "https://www.metropluscu.org/Services/Services/Other-Services",
+    "label": "Other services"
+   }
+  ],
+  "finder": "https://www.metropluscu.org/Services/Services/Other-Services",
+  "notes": "The page does not list branch addresses, so there are no map pins. The website blocked our automated check, so the text was read by a separate fetch.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "onpoint-cu",
+  "name": "OnPoint Community Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "OR"
+  ],
+  "machine": "Coin machines at most branches",
+  "access": "members",
+  "cost": "free",
+  "who": "Consumer members. Non-member use is not stated.",
+  "fee": "Free of charge to consumer members.",
+  "evidence": "\"Most of our branches have coin machines and the service is free of charge to OnPoint consumer members. Branches without coin machines: our Fremont & Williams branch and all branches located inside Fred Meyer and Safeway stores.\"",
+  "sources": [
+   {
+    "url": "https://www.onpointcu.com/faq/which-branches-have-coin-machines/",
+    "label": "Which branches have coin machines?"
+   }
+  ],
+  "finder": "https://www.onpointcu.com/faq/which-branches-have-coin-machines/",
+  "notes": "No map pins. Use its branch locator and skip the Fred Meyer and Safeway branches and the Fremont and Williams branch.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "sound-cu",
+  "name": "Sound Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "WA"
+  ],
+  "machine": "Coin counting machines at 16 branches (some staffed)",
+  "access": "members",
+  "cost": "not_stated",
+  "who": "Members and shared-branching guests. Other non-members are not mentioned.",
+  "fee": "\"Note fees posted\" on the machine. The amount is not stated on the page.",
+  "evidence": "\"Sound's coin counting service is available for members and Shared Branching guests at the branch locations listed below\": Alderwood, Bellevue, Bonney Lake, Bothell, Burien, Downtown Tacoma, Federal Way, Edmonds, Graham, Kent, Lakewood, Mukilteo, Pacific Ave, Redmond, Shoreline, Southcenter (Tukwila).",
+  "sources": [
+   {
+    "url": "https://www.soundcu.com/blog/coin-counting/",
+    "label": "Coin counting service"
+   }
+  ],
+  "finder": "https://www.soundcu.com/blog/coin-counting/",
+  "rolled": "Yes. All Sound branches accept rolled coin, according to the page.",
+  "notes": "Branch names only, so there are no map pins.",
+  "checked": "2026-12-03",
+  "branches": []
+ },
+ {
+  "id": "p1fcu",
+  "name": "P1FCU",
+  "kind": "Credit union",
+  "states": [
+   "ID",
+   "WA"
+  ],
+  "machine": "Coin counting machines at six branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. A 10% fee is taken from the total for non-members.",
+  "evidence": "\"Our coin machines will do the counting for you, and the best part is that it is free for members... A 10% fee will be taken from the total for nonmembers.\" Branches: Athol, Clarkston, Moscow, Southway, Tonasket, Warner.",
+  "sources": [
+   {
+    "url": "https://www.p1fcu.org/coin-machine",
+    "label": "Coin machine"
+   }
+  ],
+  "finder": "https://www.p1fcu.org/coin-machine",
+  "branches": [
+   {
+    "name": "Athol",
+    "street": "30465 N Roberts Road",
+    "city": "Athol",
+    "state": "ID",
+    "zip": "83801",
+    "url": "https://www.p1fcu.org/athol-branch",
+    "note": ""
+   },
+   {
+    "name": "Clarkston",
+    "street": "1301 Highland Avenue",
+    "city": "Clarkston",
+    "state": "WA",
+    "zip": "99403",
+    "url": "https://www.p1fcu.org/clarkston-branch",
+    "note": ""
+   },
+   {
+    "name": "Tonasket",
+    "street": "16 W 5th Street",
+    "city": "Tonasket",
+    "state": "WA",
+    "zip": "98855",
+    "url": "https://www.p1fcu.org/tonasket-branch",
+    "note": ""
+   },
+   {
+    "name": "Southway (Lewiston)",
+    "street": "654 Southway Avenue",
+    "city": "Lewiston",
+    "state": "ID",
+    "zip": "83501",
+    "url": "https://www.p1fcu.org/lewiston-southway-branch",
+    "note": ""
+   },
+   {
+    "name": "Warner (Lewiston)",
+    "street": "1015 Warner Avenue",
+    "city": "Lewiston",
+    "state": "ID",
+    "zip": "83501",
+    "url": "https://www.p1fcu.org/lewiston-warner-branch",
+    "note": ""
+   }
+  ],
+  "notes": "The Moscow branch is on the coin machine page but its address was not checked, so it has no map pin. Coin slips must be processed at the branch where they were printed.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "east-county-schools-fcu",
+  "name": "East County Schools Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "CA"
+  ],
+  "machine": "Automatic coin counter in the El Cajon branch lobby",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free and unlimited for members. 5% fee for non-members.",
+  "evidence": "\"FREE Unlimited Coin Counting for our Members... Free service for East County Schools members. 5% fee for non-members. Located in the El Cajon branch lobby.\"",
+  "sources": [
+   {
+    "url": "https://www.eastcountyschools.org/member-perks/services/coin-counting",
+    "label": "Coin counting"
+   },
+   {
+    "url": "https://www.eastcountyschools.org/about/locations",
+    "label": "Locations"
+   }
+  ],
+  "finder": "https://www.eastcountyschools.org/about/locations",
+  "branches": [
+   {
+    "name": "El Cajon (Main Office)",
+    "street": "1069 Graves Ave, Ste 100",
+    "city": "El Cajon",
+    "state": "CA",
+    "zip": "92021",
+    "url": "https://www.eastcountyschools.org/about/locations",
+    "note": ""
+   }
+  ],
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page.",
+  "notes": ""
+ },
+ {
+  "id": "hfs-fcu",
+  "name": "HFS Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "HI"
+  ],
+  "machine": "Coin counting machines at six branches",
+  "access": "anyone",
+  "cost": "nonmember_fee",
+  "who": "Members, and non-members for a fee.",
+  "fee": "Free for members. 10% fee on the total for non-members.",
+  "evidence": "\"All six branches, Hilo, Prince Kuhio Plaza, Kea'au, Honoka'au, Waimea, and Kona Coast, have coin counting machines... This service is free to members. There is a 10% fee assessed on the total amount collected for non-members.\" Also: \"As of November 19, 2026, the coin machine at the Hilo branch is temporarily unavailable.\"",
+  "sources": [
+   {
+    "url": "https://hfsfcu.org/coin-counting-machines/",
+    "label": "Coin machines"
+   }
+  ],
+  "finder": "https://hfsfcu.org/coin-counting-machines/",
+  "notes": "Hawaii Island. The Hilo machine was out of service on the date the page was checked. No map pins.",
+  "checked": "2026-12-03",
+  "branches": [],
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "founders-fcu",
+  "name": "Founders Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "SC"
+  ],
+  "machine": "Coin counter",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch pages.",
+  "fee": "Not stated on the branch pages.",
+  "evidence": "Both Spartanburg branch pages list \"Coin Counter\" under \"Services Available\".",
+  "sources": [
+   {
+    "url": "https://www.foundersfcu.com/locations/john-b-white-sr-blvd-office",
+    "label": "John B. White Sr. Blvd office"
+   },
+   {
+    "url": "https://www.foundersfcu.com/locations/spartanburg-east-office",
+    "label": "Spartanburg East office"
+   }
+  ],
+  "finder": "https://www.foundersfcu.com/locations",
+  "branches": [
+   {
+    "name": "John B. White Sr. Blvd office",
+    "street": "1650 John B. White Sr. Boulevard",
+    "city": "Spartanburg",
+    "state": "SC",
+    "zip": "29301",
+    "url": "https://www.foundersfcu.com/locations/john-b-white-sr-blvd-office",
+    "note": ""
+   },
+   {
+    "name": "Spartanburg East office",
+    "street": "1461 East Main Street",
+    "city": "Spartanburg",
+    "state": "SC",
+    "zip": "29307",
+    "url": "https://www.foundersfcu.com/locations/spartanburg-east-office",
+    "note": ""
+   }
+  ],
+  "notes": "Only these two branch pages were checked. Other Founders branches may have one too.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "sc-federal-cu",
+  "name": "SC Federal Credit Union",
+  "kind": "Credit union",
+  "states": [
+   "SC"
+  ],
+  "machine": "Coin counter",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch page.",
+  "fee": "Not stated on the branch page.",
+  "evidence": "The Patewood Financial Center page lists \"Coin Counter\" as a feature.",
+  "sources": [
+   {
+    "url": "https://www.scfederal.org/branches-atms/patewood-financial-center",
+    "label": "Patewood Financial Center"
+   }
+  ],
+  "finder": "https://www.scfederal.org/branches-atms/patewood-financial-center",
+  "branches": [
+   {
+    "name": "Patewood Financial Center",
+    "street": "211 Patewood Drive",
+    "city": "Greenville",
+    "state": "SC",
+    "zip": "29615",
+    "url": "https://www.scfederal.org/branches-atms/patewood-financial-center",
+    "note": ""
+   }
+  ],
+  "notes": "Only the Patewood page was checked. The website blocked our automated check, so the text was read by a separate fetch. Re-check by hand.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ },
+ {
+  "id": "pfcu-fl",
+  "name": "PFCU (Kendall branch)",
+  "kind": "Credit union",
+  "states": [
+   "FL"
+  ],
+  "machine": "Coin counting machine",
+  "access": "not_stated",
+  "cost": "not_stated",
+  "who": "Not stated on the branch page.",
+  "fee": "Not stated on the branch page.",
+  "evidence": "The Kendall branch page lists \"Coin counting machine\" under Features.",
+  "sources": [
+   {
+    "url": "https://www.powerfi.org/Personal/Access/Branches-and-ATMs/Kendall-FL-Branch",
+    "label": "Kendall branch"
+   }
+  ],
+  "finder": "https://www.powerfi.org/Personal/Access/Branches-and-ATMs/Kendall-FL-Branch",
+  "branches": [
+   {
+    "name": "Kendall",
+    "street": "8228 Mills Drive",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33183",
+    "url": "https://www.powerfi.org/Personal/Access/Branches-and-ATMs/Kendall-FL-Branch",
+    "note": ""
+   }
+  ],
+  "notes": "Only the Kendall page was checked. The website blocked our automated check, so the text was read by a separate fetch. Re-check by hand.",
+  "checked": "2026-12-03",
+  "rolled": "Not stated on the official page."
+ }
+]
